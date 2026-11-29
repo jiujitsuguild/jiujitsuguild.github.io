@@ -1,0 +1,1627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jiujitsu Guild｜Brazilian Jiujitsu Gym in Toyohashi, Aichi, Japan</title>
+<meta name="description" content="Jiujitsu Guild is a dedicated Brazilian Jiujitsu gym in Toyohashi, Aichi, Japan. Beginners and complete newcomers welcome. Age-based classes from 6 years old to adults. Visits and trial classes available anytime.">
+
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://jiujitsuguild.github.io/index-en.html">
+<link rel="alternate" hreflang="ja" href="https://jiujitsuguild.github.io/">
+<link rel="alternate" hreflang="pt-BR" href="https://jiujitsuguild.github.io/index-pt.html">
+<link rel="alternate" hreflang="en" href="https://jiujitsuguild.github.io/index-en.html">
+<link rel="alternate" hreflang="x-default" href="https://jiujitsuguild.github.io/">
+
+<!-- OGP（LINE・SNSでのリンクプレビュー用） -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jiujitsu Guild｜Brazilian Jiujitsu Gym in Toyohashi, Aichi, Japan">
+<meta property="og:description" content="One of the largest mat areas in Toyohashi at 100㎡. Beginners welcome, from age 6 to adults. Visits and trial classes available anytime.">
+<meta property="og:url" content="https://jiujitsuguild.github.io/index-en.html">
+<meta property="og:image" content="https://jiujitsuguild.github.io/images/gi_back.jpg">
+<meta property="og:site_name" content="Jiujitsu Guild">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- ファビコン -->
+<link rel="icon" type="image/jpeg" href="images/favicon.jpg">
+<link rel="apple-touch-icon" href="images/favicon.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+JP:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+<style>
+/* =====================================================================
+   Design Tokens
+   ===================================================================== */
+:root {
+  --black:   #0A0A0A;
+  --white:   #FFFFFF;
+  --red:     #C41E1E;
+  --red-dim: #8B1515;
+  --red-glow:rgba(196,30,30,0.3);
+  --gray:    #1a1a1a;
+  --gray-2:  #242424;
+  --gray-3:  #333333;
+  --muted:   #888888;
+  --border:  #2a2a2a;
+
+  --font-en: 'Bebas Neue', sans-serif;
+  --font-jp: 'Noto Sans JP', sans-serif;
+}
+
+/* =====================================================================
+   Reset & Base
+   ===================================================================== */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: var(--font-jp);
+  overflow-x: hidden;
+  line-height: 1.7;
+}
+
+/* テクスチャ背景 */
+body::before {
+  content: '';
+  position: fixed; inset: 0;
+  background-image:
+    repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(255,255,255,0.012) 2px, rgba(255,255,255,0.012) 4px),
+    repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(255,255,255,0.008) 2px, rgba(255,255,255,0.008) 4px);
+  pointer-events: none; z-index: 0;
+}
+
+/* =====================================================================
+   Typography
+   ===================================================================== */
+.en { font-family: var(--font-en); letter-spacing: 2px; }
+
+/* =====================================================================
+   Layout
+   ===================================================================== */
+.container { max-width: 1100px; margin: 0 auto; padding: 0 24px; position: relative; z-index: 1; }
+.section { padding: 96px 0; position: relative; }
+.section-label {
+  font-family: var(--font-en);
+  font-size: 11px; letter-spacing: 6px; color: var(--red);
+  text-transform: uppercase; margin-bottom: 16px; display: block;
+}
+.section-title {
+  font-family: var(--font-en);
+  font-size: clamp(36px, 6vw, 64px);
+  line-height: 1; letter-spacing: 2px;
+  color: var(--white); margin-bottom: 24px;
+}
+.section-sub {
+  font-size: 15px; color: var(--muted); line-height: 1.8;
+  max-width: 600px;
+}
+
+/* 区切り線 */
+.divider {
+  display: flex; align-items: center; gap: 16px;
+  margin: 24px 0;
+}
+.divider-line { flex: 1; height: 1px; background: var(--border); }
+.divider-dot  { width: 5px; height: 5px; background: var(--red); transform: rotate(45deg); flex-shrink: 0; }
+
+/* =====================================================================
+   Navigation
+   ===================================================================== */
+.nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  padding: 0 40px;
+  height: 64px;
+  display: flex; align-items: center; justify-content: space-between;
+  background: rgba(10,10,10,0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  transition: all 0.3s ease;
+}
+.nav-logo {
+  font-family: var(--font-en);
+  font-size: 20px; letter-spacing: 3px; color: var(--white);
+  text-decoration: none;
+}
+.nav-logo span { color: var(--red); }
+.nav-links { display: flex; align-items: center; gap: 32px; }
+.nav-links a {
+  font-size: 13px; letter-spacing: 2px; color: var(--muted);
+  text-decoration: none; text-transform: uppercase;
+  transition: color 0.2s; font-family: var(--font-en);
+}
+.nav-links a:hover { color: var(--white); }
+.nav-cta {
+  background: linear-gradient(135deg, #e02020, #C41E1E); color: var(--white);
+  padding: 8px 20px; border-radius: 4px;
+  font-size: 12px; letter-spacing: 2px;
+  text-decoration: none; font-family: var(--font-en);
+  transition: all 0.2s; border: 1px solid var(--red);
+  box-shadow: 0 4px 16px rgba(196,30,30,0.3), inset 0 1px 0 rgba(255,255,255,0.15);
+}
+.nav-cta:hover { background: transparent; color: var(--red); box-shadow: none; }
+/* English nav: keep labels on one line */
+.nav-links { gap: 22px; }
+.nav-links a { white-space: nowrap; letter-spacing: 1px; font-size: 12px; }
+.nav-logo { white-space: nowrap; font-size: 18px; letter-spacing: 2px; }
+
+/* セクション内の「見る→」系リンク用（nav-ctaと見た目は同じだが、
+   モバイルでナビのCTAを消す規則に巻き込まれないよう独立させる） */
+.teaser-cta {
+  background: linear-gradient(135deg, #e02020, #C41E1E); color: var(--white);
+  padding: 8px 20px; border-radius: 4px;
+  font-size: 12px; letter-spacing: 2px;
+  text-decoration: none; font-family: var(--font-en);
+  transition: all 0.2s; border: 1px solid var(--red);
+  box-shadow: 0 4px 16px rgba(196,30,30,0.3), inset 0 1px 0 rgba(255,255,255,0.15);
+  display: inline-block;
+}
+.teaser-cta:hover { background: transparent; color: var(--red); box-shadow: none; }
+
+/* ハンバーガー（モバイル） */
+.nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; }
+.nav-hamburger span { display: block; width: 24px; height: 2px; background: var(--white); transition: all 0.3s; }
+
+/* モバイルメニュー */
+.nav-mobile {
+  display: none;
+  position: fixed; top: 64px; left: 0; right: 0; z-index: 99;
+  background: rgba(10,10,10,0.98);
+  border-bottom: 1px solid var(--border);
+  padding: 24px 40px;
+  flex-direction: column; gap: 20px;
+}
+.nav-mobile.open { display: flex; }
+.nav-mobile a {
+  font-size: 16px; letter-spacing: 3px; color: var(--muted);
+  text-decoration: none; text-transform: uppercase;
+  font-family: var(--font-en); transition: color 0.2s;
+}
+.nav-mobile a:hover { color: var(--white); }
+
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .nav-cta { display: none; }
+  .nav-hamburger { display: flex; }
+  .nav { padding: 0 24px; }
+}
+
+/* =====================================================================
+   Hero
+   ===================================================================== */
+.hero {
+  min-height: 100vh;
+  display: flex; align-items: center;
+  padding: 120px 0 80px;
+  position: relative; overflow: hidden;
+}
+
+/* 背景装飾 */
+.hero::before {
+  content: '';
+  position: absolute; right: -150px; top: 20%;
+  width: 700px; height: 700px;
+  background: radial-gradient(circle, rgba(196,30,30,0.14) 0%, transparent 65%);
+  pointer-events: none; filter: blur(20px);
+}
+.hero::after {
+  content: '';
+  position: absolute; left: -200px; bottom: -100px;
+  width: 600px; height: 600px;
+  background: radial-gradient(circle, rgba(196,30,30,0.08) 0%, transparent 70%);
+  pointer-events: none; filter: blur(30px);
+}
+.hero-bg-text {
+  position: absolute; right: -20px; top: 50%;
+  transform: translateY(-50%);
+  font-family: var(--font-en);
+  font-size: clamp(120px, 18vw, 260px);
+  background: linear-gradient(180deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.01) 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  -webkit-text-stroke: 1px rgba(255,255,255,0.04);
+  line-height: 1; pointer-events: none;
+  letter-spacing: -4px; white-space: nowrap;
+}
+
+.hero-content { position: relative; z-index: 1; max-width: 720px; }
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 10px;
+  border: 1px solid rgba(196,30,30,0.4);
+  background: linear-gradient(135deg, rgba(196,30,30,0.15), rgba(196,30,30,0.05));
+  padding: 8px 18px; border-radius: 40px;
+  font-family: var(--font-en); font-size: 12px; letter-spacing: 4px;
+  color: #ff6b6b; text-transform: uppercase; margin-bottom: 28px;
+  box-shadow: 0 0 30px rgba(196,30,30,0.15);
+}
+.hero-badge::before { content: ''; width: 6px; height: 6px; background: #ff4444; border-radius: 50%; animation: blink 1.5s ease-in-out infinite; }
+@keyframes blink { 0%,100%{opacity:0.4;} 50%{opacity:1;} }
+
+.hero-title {
+  font-family: var(--font-en);
+  font-size: clamp(52px, 9vw, 110px);
+  line-height: 0.95; letter-spacing: 2px;
+  color: var(--white); margin-bottom: 8px;
+  text-shadow: 0 10px 60px rgba(0,0,0,0.5);
+}
+.hero-title-red {
+  display: block;
+  background: linear-gradient(135deg, #ff5252, #C41E1E);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+
+.hero-sub {
+  font-size: clamp(13px, 2vw, 16px);
+  color: var(--muted); margin: 24px 0 40px;
+  line-height: 1.8; max-width: 520px;
+}
+
+.hero-btns { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.btn-primary {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: linear-gradient(135deg, #e02020, #C41E1E); color: var(--white);
+  padding: 14px 32px; border-radius: 4px;
+  font-family: var(--font-en); font-size: 15px; letter-spacing: 3px;
+  text-decoration: none; text-transform: uppercase;
+  transition: all 0.2s; border: 1px solid var(--red);
+  box-shadow: 0 8px 30px rgba(196,30,30,0.35), inset 0 1px 0 rgba(255,255,255,0.15);
+}
+.btn-primary:hover { background: transparent; color: var(--red); }
+
+.btn-secondary {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: transparent; color: var(--white);
+  padding: 14px 32px; border-radius: 2px;
+  font-family: var(--font-en); font-size: 15px; letter-spacing: 3px;
+  text-decoration: none; text-transform: uppercase;
+  transition: all 0.2s; border: 1px solid var(--border);
+}
+.btn-secondary:hover { border-color: var(--white); }
+
+/* 統計 */
+.hero-stats {
+  display: flex; gap: 40px; margin-top: 56px;
+  padding-top: 40px; border-top: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+.hero-stat { }
+.hero-stat-num {
+  font-family: var(--font-en);
+  font-size: 36px; color: var(--red); line-height: 1;
+}
+.hero-stat-label { font-size: 12px; color: var(--muted); letter-spacing: 1px; margin-top: 4px; }
+
+/* =====================================================================
+   OPENING NOTICE
+   ===================================================================== */
+.opening-notice {
+  background: linear-gradient(135deg, rgba(196,30,30,0.12), rgba(196,30,30,0.04));
+  border: 1px solid var(--red-dim);
+  border-radius: 4px;
+  padding: 32px 40px;
+  display: flex; align-items: center; gap: 32px;
+  flex-wrap: wrap;
+}
+.opening-icon { font-size: 36px; flex-shrink: 0; }
+.opening-text h3 {
+  font-family: var(--font-en);
+  font-size: 22px; letter-spacing: 3px; color: var(--red); margin-bottom: 6px;
+}
+.opening-text p { font-size: 14px; color: var(--muted); }
+.opening-badge {
+  margin-left: auto; background: var(--red);
+  color: var(--white); padding: 8px 20px; border-radius: 2px;
+  font-family: var(--font-en); font-size: 13px; letter-spacing: 2px;
+  white-space: nowrap; flex-shrink: 0;
+}
+@media (max-width: 600px) {
+  .opening-badge { margin-left: 0; }
+  .opening-notice { padding: 24px; }
+}
+
+/* =====================================================================
+   MORNING CLASS NOTICE
+   ===================================================================== */
+.morning-notice {
+  background: linear-gradient(135deg, rgba(196,30,30,0.12), rgba(196,30,30,0.03));
+  border: 1px solid var(--red-dim); border-left: 3px solid var(--red);
+  border-radius: 4px; padding: 36px 40px;
+}
+.morning-eyebrow {
+  font-family: var(--font-en); font-size: 14px; letter-spacing: 4px; color: var(--red); margin-bottom: 10px;
+}
+.morning-title { font-size: 26px; font-weight: 900; color: var(--white); line-height: 1.4; margin-bottom: 10px; }
+.morning-lead { font-size: 16px; font-weight: 700; color: var(--white); margin-bottom: 16px; }
+.morning-notice p { font-size: 14px; color: var(--muted); line-height: 1.9; margin-bottom: 12px; }
+.morning-notice p.morning-lead { color: var(--white); font-size: 16px; }
+.morning-footer { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 18px; }
+.morning-badge {
+  background: var(--red); color: var(--white); padding: 7px 18px; border-radius: 2px;
+  font-family: var(--font-en); font-size: 13px; letter-spacing: 2px; white-space: nowrap;
+}
+.morning-note { font-size: 13px; color: var(--muted); }
+.morning-notice .nb { display: inline-block; }
+@media (max-width: 600px) {
+  .morning-notice { padding: 26px 22px; }
+  .morning-title { font-size: 21px; }
+}
+
+/* =====================================================================
+   About / Concept
+   ===================================================================== */
+.about-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 64px; align-items: center;
+}
+@media (max-width: 768px) { .about-grid { grid-template-columns: 1fr; gap: 40px; } }
+
+.about-values { display: flex; flex-direction: column; gap: 16px; margin-top: 32px; }
+.value-item {
+  display: flex; align-items: flex-start; gap: 16px;
+  padding: 16px 20px;
+  background: var(--gray); border: 1px solid var(--border);
+  border-radius: 3px; transition: border-color 0.2s;
+}
+.value-item:hover { border-color: var(--red-dim); }
+.value-num {
+  font-family: var(--font-en); font-size: 28px; color: var(--red);
+  line-height: 1; flex-shrink: 0; min-width: 32px;
+}
+.value-text h4 { font-size: 15px; font-weight: 700; color: var(--white); margin-bottom: 4px; }
+.value-text p  { font-size: 13px; color: var(--muted); line-height: 1.6; }
+
+.about-visual {
+  position: relative;
+}
+.about-quote-box {
+  background: var(--gray); border: 1px solid var(--border);
+  border-left: 4px solid var(--red);
+  border-radius: 3px; padding: 32px;
+}
+.about-quote {
+  font-family: var(--font-en);
+  font-size: clamp(18px, 3vw, 26px);
+  line-height: 1.4; letter-spacing: 1px;
+  color: var(--white); margin-bottom: 20px;
+}
+.about-quote-sub { font-size: 13px; color: var(--muted); line-height: 1.8; }
+
+/* プロフィール */
+.profile-card {
+  margin-top: 24px;
+  background: var(--gray-2); border: 1px solid var(--border);
+  border-radius: 3px; padding: 24px;
+}
+.profile-header { display: flex; align-items: center; gap: 16px; margin-bottom: 16px; }
+.profile-avatar {
+  width: 56px; height: 56px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--red), var(--red-dim));
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-en); font-size: 22px; color: var(--white);
+  flex-shrink: 0;
+}
+.profile-name { font-size: 16px; font-weight: 700; color: var(--white); }
+.profile-title { font-size: 12px; color: var(--red); letter-spacing: 1px; margin-top: 2px; }
+.profile-stats { display: flex; gap: 20px; flex-wrap: wrap; }
+.ps-item { text-align: center; }
+.ps-num { font-family: var(--font-en); font-size: 24px; color: var(--red); line-height: 1; }
+.ps-label { font-size: 11px; color: var(--muted); margin-top: 2px; }
+.profile-achievements { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border); }
+.achievement-item { font-size: 12px; color: var(--muted); padding: 3px 0; display: flex; align-items: center; gap: 8px; }
+.achievement-item::before { content: '▸'; color: var(--red); flex-shrink: 0; }
+
+/* =====================================================================
+   Athletes（試合の記録・アルバム形式）
+   ===================================================================== */
+.album-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px; margin-top: 40px;
+}
+.album-item {
+  position: relative; border-radius: 4px; overflow: hidden;
+  aspect-ratio: 4/5; border: 1px solid var(--border);
+  cursor: pointer; background: var(--gray-2);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.album-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(196,30,30,0.22);
+  border-color: var(--red-dim);
+}
+.album-item img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.album-photo-fallback {
+  width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-en); font-size: 13px; color: var(--muted); text-align: center; padding: 12px;
+  background: linear-gradient(135deg, var(--gray-2), var(--black));
+}
+.album-caption {
+  position: absolute; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(180deg, transparent, rgba(0,0,0,0.92));
+  padding: 24px 12px 10px; font-size: 11.5px; color: var(--white); line-height: 1.5;
+  opacity: 0; transition: opacity 0.2s ease;
+}
+.album-item:hover .album-caption { opacity: 1; }
+
+/* ライトボックス */
+.lightbox-overlay {
+  display: none; position: fixed; inset: 0; z-index: 500;
+  background: rgba(5,5,5,0.96); align-items: center; justify-content: center;
+  flex-direction: column; padding: 24px;
+}
+.lightbox-overlay.show { display: flex; }
+.lightbox-img { max-width: min(90vw, 760px); max-height: 68vh; object-fit: contain; border-radius: 4px; }
+.lightbox-caption { color: var(--white); font-size: 14px; margin-top: 18px; text-align: center; max-width: 600px; line-height: 1.7; }
+.lightbox-close {
+  position: absolute; top: 24px; right: 28px; font-size: 30px; color: var(--white);
+  background: none; border: none; cursor: pointer; line-height: 1; opacity: 0.7;
+}
+.lightbox-close:hover { opacity: 1; }
+.lightbox-nav {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  background: rgba(255,255,255,0.06); border: 1px solid var(--border); color: var(--white);
+  font-size: 22px; width: 46px; height: 46px; border-radius: 50%; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+}
+.lightbox-nav:hover { border-color: var(--red-dim); background: rgba(196,30,30,0.15); }
+.lightbox-prev { left: 16px; }
+.lightbox-next { right: 16px; }
+@media (max-width: 640px) {
+  .lightbox-nav { width: 40px; height: 40px; font-size: 18px; }
+  .lightbox-prev { left: 6px; } .lightbox-next { right: 6px; }
+}
+
+/* =====================================================================
+   Classes
+   ===================================================================== */
+.classes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px; margin-top: 48px;
+}
+.class-card {
+  background: var(--gray); border: 1px solid var(--border);
+  border-radius: 4px; padding: 28px 24px;
+  position: relative; overflow: hidden;
+  transition: all 0.3s ease;
+}
+.class-card::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+}
+.class-card.adult::before  { background: linear-gradient(90deg, var(--red), var(--red-dim)); }
+.class-card.kids-a::before { background: linear-gradient(90deg, #1e6fc4, #154ea8); }
+.class-card.kids-b::before { background: linear-gradient(90deg, #1ea874, #0d6b4a); }
+.class-card.kids-c::before { background: linear-gradient(90deg, #c48a1e, #8b5e10); }
+.class-card.open::before   { background: linear-gradient(90deg, #8b1ec4, #5e0d8b); }
+.class-card.private::before { background: linear-gradient(90deg, var(--muted), #555); }
+.class-card.morning::before { background: linear-gradient(90deg, #e0a030, #a86f10); }
+.class-card.morning .class-tag { background: rgba(224,160,48,0.15); color: #e8b44f; border: 1px solid rgba(224,160,48,0.3); }
+.class-card.judo::before   { background: linear-gradient(90deg, #1ec4a8, #0d8b74); }
+
+.class-card:hover {
+  border-color: rgba(196,30,30,0.3);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+.class-tag {
+  display: inline-block; font-family: var(--font-en);
+  font-size: 10px; letter-spacing: 3px; padding: 3px 10px;
+  border-radius: 2px; margin-bottom: 14px;
+}
+.class-card.adult  .class-tag { background: rgba(196,30,30,0.15); color: #e05555; border: 1px solid rgba(196,30,30,0.3); }
+.class-card.kids-a .class-tag { background: rgba(30,111,196,0.15); color: #5599e0; border: 1px solid rgba(30,111,196,0.3); }
+.class-card.kids-b .class-tag { background: rgba(30,168,116,0.15); color: #40c890; border: 1px solid rgba(30,168,116,0.3); }
+.class-card.kids-c .class-tag { background: rgba(196,138,30,0.15); color: #e0b040; border: 1px solid rgba(196,138,30,0.3); }
+.class-card.open   .class-tag { background: rgba(139,30,196,0.15); color: #b060e0; border: 1px solid rgba(139,30,196,0.3); }
+.class-card.private .class-tag { background: rgba(100,100,100,0.15); color: #aaa; border: 1px solid rgba(100,100,100,0.3); }
+.class-card.judo   .class-tag { background: rgba(30,196,168,0.15); color: #40d8c0; border: 1px solid rgba(30,196,168,0.3); }
+
+.class-name { font-family: var(--font-en); font-size: 22px; letter-spacing: 1px; color: var(--white); margin-bottom: 6px; }
+.class-age  { font-size: 12px; color: var(--muted); margin-bottom: 14px; }
+.class-desc { font-size: 13px; color: var(--muted); line-height: 1.7; margin-bottom: 18px; }
+.class-schedule {
+  background: var(--gray-2); border-radius: 2px; padding: 12px 14px;
+  font-size: 12px; color: var(--muted); line-height: 1.8;
+}
+.class-schedule strong { color: var(--white); }
+.class-price {
+  margin-top: 14px; display: flex; align-items: baseline; gap: 6px;
+}
+.class-price-num { font-family: var(--font-en); font-size: 24px; color: var(--white); }
+.class-price-unit { font-size: 12px; color: var(--muted); }
+
+/* =====================================================================
+   Schedule Table
+   ===================================================================== */
+.schedule-table { width: 100%; border-collapse: collapse; margin-top: 40px; }
+.schedule-table th {
+  background: var(--gray-2); padding: 12px 16px;
+  font-family: var(--font-en); font-size: 12px; letter-spacing: 2px;
+  color: var(--muted); text-align: left; border-bottom: 1px solid var(--border);
+}
+.schedule-table td {
+  padding: 14px 16px; border-bottom: 1px solid var(--border);
+  font-size: 13px; color: var(--white);
+}
+.schedule-table tr:last-child td { border-bottom: none; }
+.schedule-table tr:hover td { background: rgba(255,255,255,0.02); }
+.sched-tag {
+  display: inline-block; font-size: 11px; padding: 2px 8px;
+  border-radius: 2px; font-family: var(--font-en); letter-spacing: 1px;
+}
+.st-adult   { background: rgba(196,30,30,0.15);   color: #e05555; }
+.st-kids-a  { background: rgba(30,111,196,0.15);  color: #5599e0; }
+.st-kids-b  { background: rgba(30,168,116,0.15);  color: #40c890; }
+.st-kids-c  { background: rgba(196,138,30,0.15);  color: #e0b040; }
+.st-open    { background: rgba(139,30,196,0.15);  color: #b060e0; }
+.st-private { background: rgba(100,100,100,0.15); color: #aaa; }
+.st-judo    { background: rgba(30,196,168,0.15);  color: #40d8c0; }
+
+@media (max-width: 600px) {
+  .schedule-table { font-size: 12px; }
+  .schedule-table th, .schedule-table td { padding: 10px 10px; }
+}
+
+/* =====================================================================
+   Pricing
+   ===================================================================== */
+.pricing-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px; margin-top: 48px;
+}
+.price-card {
+  background: var(--gray); border: 1px solid var(--border);
+  border-radius: 6px; padding: 28px 24px;
+  transition: all 0.3s;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2), inset 0 1px 0 rgba(255,255,255,0.03);
+}
+.price-card.featured {
+  border-color: var(--red-dim);
+  background: linear-gradient(135deg, rgba(196,30,30,0.08), var(--gray));
+  box-shadow: 0 0 30px rgba(196,30,30,0.15), inset 0 1px 0 rgba(255,255,255,0.05);
+}
+.price-card:hover { transform: translateY(-4px); box-shadow: 0 8px 30px rgba(0,0,0,0.3); }
+.price-card-tag {
+  font-family: var(--font-en); font-size: 10px; letter-spacing: 3px;
+  color: var(--red); text-transform: uppercase; margin-bottom: 8px; display: block;
+}
+.price-card-name { font-family: var(--font-en); font-size: 20px; color: var(--white); margin-bottom: 4px; }
+.price-card-age  { font-size: 12px; color: var(--muted); margin-bottom: 20px; }
+.price-card-amount {
+  display: flex; align-items: baseline; gap: 4px; margin-bottom: 6px;
+}
+.price-main { font-family: var(--font-en); font-size: 36px; color: var(--white); line-height: 1; }
+.price-unit { font-size: 13px; color: var(--muted); }
+.price-note { font-size: 12px; color: var(--muted); }
+.price-divider { height: 1px; background: var(--border); margin: 20px 0; }
+.price-features { display: flex; flex-direction: column; gap: 8px; }
+.price-feature { font-size: 13px; color: var(--muted); display: flex; align-items: center; gap: 8px; }
+.price-feature::before { content: '✓'; color: var(--red); font-weight: 700; flex-shrink: 0; }
+
+/* キャンペーン */
+.campaign-box {
+  background: linear-gradient(135deg, rgba(196,30,30,0.15), rgba(196,30,30,0.05));
+  border: 1px solid var(--red-dim);
+  border-radius: 4px; padding: 32px 40px;
+  margin-top: 40px; position: relative; overflow: hidden;
+}
+.campaign-box::before {
+  content: 'CAMPAIGN'; position: absolute; right: -20px; top: 50%;
+  transform: translateY(-50%) rotate(90deg);
+  font-family: var(--font-en); font-size: 60px;
+  color: rgba(196,30,30,0.06); line-height: 1; pointer-events: none;
+}
+.campaign-title { font-family: var(--font-en); font-size: 22px; letter-spacing: 3px; color: var(--red); margin-bottom: 12px; }
+.campaign-items { display: flex; flex-direction: column; gap: 8px; }
+.campaign-item { font-size: 14px; color: var(--white); display: flex; align-items: center; gap: 10px; }
+.campaign-item::before { content: '⚔'; font-size: 12px; color: var(--red); }
+.campaign-note { margin-top: 16px; font-size: 12px; color: var(--muted); }
+
+/* =====================================================================
+   Testimonials
+   ===================================================================== */
+.testimonial-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+}
+@media (max-width: 880px) { .testimonial-grid { grid-template-columns: 1fr; } }
+.testimonial-card {
+  background: var(--gray); border: 1px solid var(--border);
+  border-radius: 6px; padding: 28px 26px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2), inset 0 1px 0 rgba(255,255,255,0.03);
+  position: relative;
+}
+.testimonial-quote-mark {
+  font-family: var(--font-en); font-size: 48px; color: var(--red-dim);
+  line-height: 1; margin-bottom: 8px; opacity: 0.6;
+}
+.testimonial-text {
+  font-size: 14px; color: var(--white); line-height: 1.9; margin-bottom: 20px;
+}
+.testimonial-author { display: flex; align-items: center; gap: 12px; }
+.testimonial-avatar {
+  width: 40px; height: 40px; border-radius: 50%;
+  background: var(--gray-2); border: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-en); font-size: 15px; color: var(--muted);
+  flex-shrink: 0;
+}
+.testimonial-meta { font-size: 12px; }
+.testimonial-name { color: var(--white); font-weight: 700; margin-bottom: 2px; }
+.testimonial-role { color: var(--muted); }
+
+/* =====================================================================
+   Q&A
+   ===================================================================== */
+.qa-list { display: flex; flex-direction: column; gap: 12px; margin-top: 48px; }
+.qa-item {
+  background: var(--gray); border: 1px solid var(--border);
+  border-radius: 3px; overflow: hidden;
+  transition: border-color 0.2s;
+}
+.qa-item.open { border-color: var(--red-dim); }
+.qa-question {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 20px 24px; cursor: pointer; gap: 16px;
+  transition: background 0.2s;
+}
+.qa-question:hover { background: rgba(255,255,255,0.02); }
+.qa-q-text { font-size: 15px; font-weight: 500; color: var(--white); line-height: 1.5; }
+.qa-q-icon {
+  font-family: var(--font-en); font-size: 20px; color: var(--red);
+  flex-shrink: 0; transition: transform 0.3s ease;
+  width: 24px; height: 24px; display: flex; align-items: center; justify-content: center;
+}
+.qa-item.open .qa-q-icon { transform: rotate(45deg); }
+.qa-answer {
+  display: none; padding: 0 24px 20px;
+  font-size: 14px; color: var(--muted); line-height: 1.8;
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+}
+.qa-item.open .qa-answer { display: block; }
+
+/* =====================================================================
+   Access
+   ===================================================================== */
+.access-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 48px; align-items: start; margin-top: 48px;
+}
+@media (max-width: 768px) { .access-grid { grid-template-columns: 1fr; } }
+
+.access-info { display: flex; flex-direction: column; gap: 20px; }
+.access-item { display: flex; gap: 16px; align-items: flex-start; }
+.access-icon { font-size: 18px; flex-shrink: 0; margin-top: 2px; }
+.access-label { font-size: 11px; letter-spacing: 2px; color: var(--red); font-family: var(--font-en); text-transform: uppercase; margin-bottom: 4px; }
+.access-value { font-size: 14px; color: var(--white); line-height: 1.6; }
+.access-note  { font-size: 12px; color: var(--muted); margin-top: 4px; }
+
+.map-placeholder {
+  background: var(--gray); border: 1px solid var(--border);
+  border-radius: 4px; overflow: hidden;
+  aspect-ratio: 4/3;
+}
+.map-placeholder iframe {
+  width: 100%; height: 100%; border: none;
+}
+.map-placeholder-fallback {
+  width: 100%; height: 100%;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 12px; color: var(--muted);
+}
+.map-placeholder-fallback .map-icon { font-size: 40px; }
+.map-placeholder-fallback p { font-size: 13px; text-align: center; }
+
+/* =====================================================================
+   Contact / CTA
+   ===================================================================== */
+.contact-section {
+  background: linear-gradient(180deg, var(--black) 0%, var(--gray) 50%, var(--black) 100%);
+  padding: 96px 0;
+  text-align: center; position: relative; overflow: hidden;
+}
+.contact-section::before {
+  content: 'JOIN US';
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%);
+  font-family: var(--font-en); font-size: clamp(80px, 15vw, 200px);
+  color: rgba(255,255,255,0.02); line-height: 1; pointer-events: none;
+  white-space: nowrap;
+}
+.contact-title { font-family: var(--font-en); font-size: clamp(36px, 6vw, 72px); color: var(--white); margin-bottom: 16px; }
+.contact-sub { font-size: 15px; color: var(--muted); margin-bottom: 48px; line-height: 1.8; max-width: 500px; margin-left: auto; margin-right: auto; }
+
+.contact-btns { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; }
+
+.btn-line {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: #06C755; color: var(--white);
+  padding: 16px 36px; border-radius: 4px;
+  font-family: var(--font-en); font-size: 16px; letter-spacing: 2px;
+  text-decoration: none; text-transform: uppercase;
+  transition: all 0.2s; box-shadow: 0 4px 20px rgba(6,199,85,0.3);
+}
+.btn-line:hover { opacity: 0.85; transform: translateY(-2px); }
+
+.btn-instagram {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: transparent; color: var(--white);
+  padding: 16px 36px; border-radius: 4px; border: 1px solid var(--border);
+  font-family: var(--font-en); font-size: 16px; letter-spacing: 2px;
+  text-decoration: none; text-transform: uppercase;
+  transition: all 0.2s;
+}
+.btn-instagram:hover { border-color: var(--white); }
+
+/* =====================================================================
+   Footer
+   ===================================================================== */
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 40px 0; position: relative; z-index: 1;
+}
+.footer-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 20px;
+}
+.footer-logo { font-family: var(--font-en); font-size: 18px; letter-spacing: 3px; color: var(--white); }
+.footer-logo span { color: var(--red); }
+.footer-links { display: flex; gap: 24px; flex-wrap: wrap; }
+.footer-links a { font-size: 12px; color: var(--muted); text-decoration: none; letter-spacing: 1px; transition: color 0.2s; }
+.footer-links a:hover { color: var(--white); }
+.footer-copy { width: 100%; text-align: center; font-size: 11px; color: var(--muted); margin-top: 20px; letter-spacing: 1px; }
+
+/* =====================================================================
+   Floating CTA（スマホ用）
+   ===================================================================== */
+.floating-cta {
+  position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
+  z-index: 90; display: none;
+}
+.floating-cta a {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: var(--red); color: var(--white);
+  padding: 14px 32px; border-radius: 40px;
+  font-family: var(--font-en); font-size: 14px; letter-spacing: 2px;
+  text-decoration: none; text-transform: uppercase;
+  box-shadow: 0 4px 24px rgba(196,30,30,0.5);
+  white-space: nowrap;
+}
+@media (max-width: 768px) { .floating-cta { display: block; } }
+
+/* =====================================================================
+   Language Switcher
+   ===================================================================== */
+.lang-switch {
+  font-size: 22px; line-height: 1;
+  text-decoration: none;
+  transition: transform 0.2s, opacity 0.2s;
+  opacity: 0.85;
+  display: inline-flex; align-items: center;
+}
+.lang-switch:hover { transform: scale(1.15); opacity: 1; }
+.lang-switch-mobile { display: none; font-size: 22px; line-height: 1; text-decoration: none; opacity: 0.85; }
+@media (max-width: 768px) {
+  .lang-switch-mobile { display: inline-flex; align-items: center; }
+}
+/* タブレット横向き・小さめのノートPC：ナビ項目が1行に収まらないのでハンバーガーに切り替え */
+@media (max-width: 1200px) {
+  .nav-links { display: none; }
+  .nav-hamburger { display: flex; }
+  .lang-switch-mobile { display: inline-flex; align-items: center; }
+}
+
+/* =====================================================================
+   Animations
+   ===================================================================== */
+.fade-in {
+  opacity: 0; transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.fade-in.visible { opacity: 1; transform: translateY(0); }
+
+/* =====================================================================
+   Responsive
+   ===================================================================== */
+@media (max-width: 768px) {
+  .section { padding: 64px 0; }
+  .hero { padding: 100px 0 64px; min-height: auto; }
+  .hero-bg-text { display: none; }
+  .hero-stats { gap: 24px; }
+  .campaign-box { padding: 24px; }
+}
+</style>
+</head>
+<body>
+
+<!-- =====================================================================
+     Navigation
+     ===================================================================== -->
+<nav class="nav">
+  <a href="#" class="nav-logo">JIUJITSU <span>GUILD</span></a>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#classes">Classes</a>
+    <a href="#pricing">Pricing</a>
+    <a href="instructors.html">Instructors</a>
+    <a href="facility.html">Facility</a>
+    <a href="#qa">FAQ</a>
+    <a href="#access">Access</a>
+    <a href="booking_prototype.html">Private</a>
+    <a href="#contact" class="nav-cta">Book Trial</a>
+    <a href="index.html" class="lang-switch" title="日本語版">🇯🇵</a>
+    <a href="index-pt.html" class="lang-switch" title="Versão em Português">🇧🇷</a>
+  </div>
+  <div style="display:flex; align-items:center; gap:12px;">
+    <a href="index.html" class="lang-switch-mobile" title="日本語版">🇯🇵</a>
+    <a href="index-pt.html" class="lang-switch-mobile" title="Versão em Português">🇧🇷</a>
+    <div class="nav-hamburger" onclick="toggleMenu()" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- モバイルメニュー -->
+<div class="nav-mobile" id="navMobile">
+  <a href="#about"   onclick="toggleMenu()">About</a>
+  <a href="#classes" onclick="toggleMenu()">Classes</a>
+  <a href="#pricing" onclick="toggleMenu()">Pricing</a>
+  <a href="instructors.html" onclick="toggleMenu()">Instructors</a>
+  <a href="facility.html" onclick="toggleMenu()">Facility</a>
+  <a href="#qa"      onclick="toggleMenu()">FAQ</a>
+  <a href="#access"  onclick="toggleMenu()">Access</a>
+  <a href="booking_prototype.html" onclick="toggleMenu()">Private</a>
+  <a href="#contact" onclick="toggleMenu()" style="color:var(--red);">Book a Trial →</a>
+</div>
+
+<!-- =====================================================================
+     Hero
+     ===================================================================== -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-bg-text">GUILD</div>
+    <div class="hero-content">
+      <div class="hero-badge">Yoshikawa-cho, Toyohashi, Aichi — NOW OPEN</div>
+      <h1 class="hero-title">
+        JIUJITSU
+        <span class="hero-title-red">GUILD</span>
+      </h1>
+      <p class="hero-sub">
+        A place where people of skill gather, and technique does the talking.<br>
+        A dedicated Brazilian Jiujitsu gym, now open in Toyohashi.<br>
+        From beginners to competitors, from age 6 to adults.
+      </p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">⚔ Book a Trial Class</a>
+        <a href="#classes" class="btn-secondary">View Classes →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     Morning Class Announcement（2027年〜 朝クラス開始の告知）
+     ===================================================================== -->
+<div class="container" style="margin: 8px auto 0; position:relative; z-index:1;">
+  <div class="morning-notice fade-in">
+    <div class="morning-eyebrow">NEWS — MORNING CLASS</div>
+    <h2 class="morning-title"><span class="nb">Starting in 2027,</span> <span class="nb">we open a morning class.</span></h2>
+    <p class="morning-lead"><span class="nb">More ways to train</span> <span class="nb">Brazilian Jiujitsu in Toyohashi.</span></p>
+    <p>
+      For those who can't make it in the evening because of work or family, for people coming off a night shift, or anyone who wants to start the day on the mats — we want Brazilian Jiujitsu to be there for you. That's why Jiujitsu Guild is opening the mats in the morning too.
+    </p>
+    <p>
+      A place where people of skill gather, and technique does the talking — and we're extending that circle to the morning. First-timers and members of other gyms are as welcome as ever.
+    </p>
+    <div class="morning-footer">
+      <span class="morning-badge">2027.1.4 START</span>
+      <span class="morning-note">Mon–Fri 10:45–12:15</span>
+    </div>
+  </div>
+</div>
+
+<!-- 入会金無料キャンペーン（2026.11.25〜2027.1.31） -->
+<div class="container" style="margin: 20px auto 0; position:relative; z-index:1;">
+  <div class="campaign-box fade-in" style="margin-top:0;">
+    <div style="position:absolute; right:-20px; top:50%; transform:translateY(-50%) rotate(90deg); font-family:var(--font-en); font-size:60px; color:rgba(196,30,30,0.06); line-height:1; pointer-events:none;">FREE</div>
+    <div class="campaign-title">⚔ <span style="display:inline-block">Morning Class Launch:</span> <span style="display:inline-block">Free Registration Fee</span></div>
+    <div class="campaign-items">
+      <div class="campaign-item"><div><strong style="color:var(--white); font-size:16px;"><span style="display:inline-block">Registration fee ¥10,000 → FREE</span> <span style="display:inline-block">(first 20 people)</span></strong></div></div>
+      <div class="campaign-item"><div>Period: <span style="display:inline-block">Nov 25, 2026</span> – <span style="display:inline-block">Jan 31, 2027</span></div></div>
+    </div>
+    <div class="campaign-note">Visits and trial classes are always welcome. Contact us on <a href="https://line.me/ti/p/BVePeGKQuA" target="_blank" style="color:var(--red);">LINE</a> or by DM on <a href="https://www.instagram.com/jiujitsu_guild" target="_blank" style="color:var(--red);">Instagram</a>.</div>
+  </div>
+</div>
+
+<!-- =====================================================================
+     About
+     ===================================================================== -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="fade-in">
+        <span class="section-label">About</span>
+        <h2 class="section-title">ABOUT<br>JIUJITSU<br>GUILD</h2>
+        <div class="divider"><div class="divider-line"></div><div class="divider-dot"></div></div>
+        <p class="section-sub">
+          In medieval Europe, skilled craftsmen gathered in "guilds" to sharpen one another's craft.
+          We bring that idea to the world of jiujitsu.
+          We are building a place in Toyohashi where people come together for technique, beyond the walls of any one team.
+          The Sunday open mat — open to everyone, not just jiujitsu but judo, MMA and more — is where that idea comes to life.
+        </p>
+        <div class="about-values">
+          <div class="value-item">
+            <div class="value-num">01</div>
+            <div class="value-text"><h4>Openness</h4><p>We welcome training together with people from different backgrounds.</p></div>
+          </div>
+          <div class="value-item">
+            <div class="value-num">02</div>
+            <div class="value-text"><h4>Quality</h4><p>We keep teaching quality high through instructor training, standards and feedback.</p></div>
+          </div>
+          <div class="value-item">
+            <div class="value-num">03</div>
+            <div class="value-text"><h4>Respect</h4><p>On the mat, everyone is equal — beginners and black belts alike.</p></div>
+          </div>
+          <div class="value-item">
+            <div class="value-num">04</div>
+            <div class="value-text"><h4>Consistency</h4><p>We value quiet persistence over flashy moments.</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="fade-in">
+        <div class="about-quote-box">
+          <div class="about-quote">"A way in for beginners. A stage for technique for the experienced."</div>
+          <div class="about-quote-sub">
+            As a gym dedicated exclusively to Brazilian Jiujitsu, we offer a welcoming place for beginners to start
+            and a place for competitors to sharpen their skills.
+            Classes are taught in Japanese, and we are putting down jiujitsu roots in Toyohashi.
+          </div>
+        </div>
+        <div class="profile-card">
+          <div class="profile-header">
+            <div class="profile-avatar">L</div>
+            <div>
+              <div class="profile-name">Lucas Tahira</div>
+              <div class="profile-title">Founder / Black Belt Instructor</div>
+            </div>
+          </div>
+          <div class="profile-achievements">
+            <div class="achievement-item">Many podium finishes in competitions in Japan and abroad, from white belt to black belt</div>
+            <div class="achievement-item">14 years of jiujitsu and 7 years of coaching experience</div>
+            <div class="achievement-item">Extensive coaching experience, from beginners to competitors</div>
+            <div class="achievement-item">Trained under EVOX BJJ</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     Instructors Teaser
+     ===================================================================== -->
+<section style="padding: 56px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+  <div class="container" style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:20px;">
+    <div>
+      <span class="section-label" style="margin-bottom:8px;">Instructors</span>
+      <div style="font-size:20px; font-weight:700; color:var(--white);">Taught by active black belt instructors</div>
+      <div style="font-size:13px; color:var(--muted); margin-top:6px;">The background and teaching philosophy of our founder and coaches (in Japanese)　<a href="results.html" style="color:var(--red); text-decoration:none; white-space:nowrap;">Competition Results (JA) →</a></div>
+    </div>
+    <a href="instructors.html" class="teaser-cta" style="white-space:nowrap;">View Instructors (JA) →</a>
+  </div>
+</section>
+
+<!-- =====================================================================
+     Athletes（試合の記録・アルバム）
+     ===================================================================== -->
+<section class="section" id="gallery">
+  <div class="container">
+    <span class="section-label">Gallery</span>
+    <h2 class="section-title">Training Scenes</h2>
+    <div class="divider"><div class="divider-line"></div><div class="divider-dot"></div></div>
+    <p class="section-sub">
+      A look at everyday life and training at Jiujitsu Guild.
+      <a href="facility.html" style="color:var(--red); text-decoration:none; white-space:nowrap;">Facility photos (JA) →</a>
+    </p>
+
+    <div class="album-grid" id="albumGrid"></div>
+  </div>
+</section>
+
+<!-- ライトボックス（拡大表示） -->
+<div class="lightbox-overlay" id="lightboxOverlay" onclick="if(event.target===this) closeLightbox()">
+  <button class="lightbox-close" onclick="closeLightbox()">×</button>
+  <button class="lightbox-nav lightbox-prev" onclick="navLightbox(-1)">‹</button>
+  <img class="lightbox-img" id="lightboxImg" src="" alt="">
+  <button class="lightbox-nav lightbox-next" onclick="navLightbox(1)">›</button>
+  <div class="lightbox-caption" id="lightboxCaption"></div>
+</div>
+
+<script>
+// ===== アルバム =====
+// 新しい写真を追加する時は、この配列に1行足すだけでOK（サイズもレイアウトも自動）
+// src: 画像ファイルのパス（images/album/ 以下に写真を置いてください）
+// caption: 省略可。一言添えたい時だけ書けばOK（大会名や結果と紐付ける必要はありません）
+const matchPhotos = [
+  // 写真準備中。追加する時の例：
+  // { src: 'images/album/photo-01.jpg' },
+];
+
+const albumGrid = document.getElementById('albumGrid');
+
+if (matchPhotos.length === 0) {
+  albumGrid.innerHTML = '<div style="grid-column:1/-1; border:1px dashed var(--border); border-radius:4px; padding:48px 24px; text-align:center; color:var(--muted); font-size:14px;"><div style="font-family:var(--font-en); letter-spacing:3px; color:var(--red); margin-bottom:8px;">COMING SOON</div>Training photos are coming soon.</div>';
+} else {
+  matchPhotos.forEach((photo, i) => {
+    const item = document.createElement('div');
+    item.className = 'album-item';
+    item.onclick = () => openLightbox(i);
+    const caption = photo.caption || '';
+    item.innerHTML = `
+      <img src="${photo.src}" alt="Jiujitsu Guild" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+      <div class="album-photo-fallback" style="display:none;">JIUJITSU GUILD</div>
+      ${caption ? `<div class="album-caption">${caption}</div>` : ''}
+    `;
+    albumGrid.appendChild(item);
+  });
+}
+
+let lightboxIndex = 0;
+function openLightbox(i) {
+  lightboxIndex = i;
+  renderLightbox();
+  document.getElementById('lightboxOverlay').classList.add('show');
+}
+function closeLightbox() {
+  document.getElementById('lightboxOverlay').classList.remove('show');
+}
+function navLightbox(dir) {
+  lightboxIndex = (lightboxIndex + dir + matchPhotos.length) % matchPhotos.length;
+  renderLightbox();
+}
+function renderLightbox() {
+  const photo = matchPhotos[lightboxIndex];
+  document.getElementById('lightboxImg').src = photo.src;
+  document.getElementById('lightboxImg').alt = 'JIUJITSU GUILD';
+  document.getElementById('lightboxCaption').textContent = photo.caption || '';
+}
+document.addEventListener('keydown', (e) => {
+  const overlay = document.getElementById('lightboxOverlay');
+  if (!overlay.classList.contains('show')) return;
+  if (e.key === 'Escape') closeLightbox();
+  if (e.key === 'ArrowLeft') navLightbox(-1);
+  if (e.key === 'ArrowRight') navLightbox(1);
+});
+</script>
+
+<!-- =====================================================================
+     Classes
+     ===================================================================== -->
+<section class="section" id="classes" style="background: var(--gray);">
+  <div class="container">
+    <span class="section-label fade-in">Classes</span>
+    <h2 class="section-title fade-in">Classes</h2>
+    <p class="section-sub fade-in">We offer classes for every goal and age, from 6 years old to adults.</p>
+    <p class="section-sub fade-in" style="margin-top:8px; color:var(--red);">For kids' classes, just coming to watch is more than welcome. Come see the atmosphere on the mat for yourself.</p>
+
+    <div class="classes-grid">
+      <!-- 朝クラス（2027.1.4〜） -->
+      <div class="class-card morning fade-in">
+        <span class="class-tag">Morning</span>
+        <div class="class-name">Morning Class</div>
+        <div class="class-age">Ages 16+ / Beginners to competitors / Starts Jan 4, 2027</div>
+        <div class="class-desc">For anyone who can't come in the evening, who is coming off a night shift, or who wants to start the day on the mats. Visitors are welcome too.</div>
+        <div class="class-schedule">
+          <strong>Weekdays (Mon–Fri)</strong> 10:45–12:15
+        </div>
+      </div>
+
+      <!-- アダルト -->
+      <div class="class-card adult fade-in">
+        <span class="class-tag">Adult</span>
+        <div class="class-name">Adult Class</div>
+        <div class="class-age">Ages 16+ / Beginners to competitors</div>
+        <div class="class-desc">For complete beginners through to competition-minded athletes. From fundamental movements to match techniques, we teach to your level.</div>
+        <div class="class-schedule">
+          <strong>Weekdays (Mon–Fri)</strong> 20:30–22:00<br>
+          <strong>Sunday</strong> 18:00–20:00
+        </div>
+        <div class="class-price">
+          <span class="class-price-num">9,900</span>
+          <span class="class-price-unit">yen / month (tax incl.)</span>
+        </div>
+      </div>
+
+      <!-- キッズA -->
+      <div class="class-card kids-a fade-in">
+        <span class="class-tag">Kids A</span>
+        <div class="class-name">Kids A Class</div>
+        <div class="class-age">Ages 9–12</div>
+        <div class="class-desc">Technique, of course — but also greetings, manners and the determination to see things through. A belt promotion system lets kids feel their progress while having fun.</div>
+        <div class="class-schedule">
+          <strong>Tue &amp; Thu</strong> 19:00–20:00<br>
+          <strong>Sunday</strong> 10:30–11:30
+        </div>
+        <div class="class-price">
+          <span class="class-price-num">7,700</span>
+          <span class="class-price-unit">yen / month (tax incl.)</span>
+        </div>
+      </div>
+
+      <!-- キッズB -->
+      <div class="class-card kids-b fade-in">
+        <span class="class-tag">Kids B</span>
+        <div class="class-name">Kids B Class</div>
+        <div class="class-age">Ages 13–15</div>
+        <div class="class-desc">Advanced techniques for competition-minded students. Serious coaching suited to the build and strength of junior-high-age students.</div>
+        <div class="class-schedule">
+          <strong>Mon, Wed &amp; Fri</strong> 19:00–20:00
+        </div>
+        <div class="class-price">
+          <span class="class-price-num">7,700</span>
+          <span class="class-price-unit">yen / month (tax incl.)</span>
+        </div>
+      </div>
+
+      <!-- キッズC -->
+      <div class="class-card kids-c fade-in">
+        <span class="class-tag">Kids C</span>
+        <div class="class-name">Kids C Class</div>
+        <div class="class-age">Ages 6–8 / Pay per class</div>
+        <div class="class-desc">An introductory class that brings kids to jiujitsu through play. No gi needed — comfortable clothes are fine. No registration fee either.</div>
+        <div class="class-schedule">
+          <strong>Sunday</strong> 13:00–14:00
+        </div>
+        <div class="class-price">
+          <span class="class-price-num">1,500</span>
+          <span class="class-price-unit">yen / class (tax incl.) No registration fee</span>
+        </div>
+      </div>
+
+      <!-- オープンマット -->
+      <div class="class-card open fade-in">
+        <span class="class-tag">Open Mat</span>
+        <div class="class-name">Guild Open Mat</div>
+        <div class="class-age">Any gym / All levels welcome</div>
+        <div class="class-desc">Not limited to jiujitsu. Free training rather than an instructor-led class, and people from judo, MMA and other sports are welcome. It is the heart of our community-style gym, where people gather for technique beyond the walls of any one team.</div>
+        <div class="class-schedule">
+          <strong>Sunday</strong> 14:30–17:30
+        </div>
+        <div class="class-price">
+          <span class="class-price-num" style="font-size:16px;">Free for members / ¥2,000 for outside visitors</span>
+        </div>
+      </div>
+
+      <!-- 柔道クラス（マンスリー） -->
+      <div class="class-card judo fade-in">
+        <span class="class-tag">Monthly</span>
+        <div class="class-name">Judo Class</div>
+        <div class="class-age">Any belt, any age / Any gym</div>
+        <div class="class-desc">Held once a month under the theme "judo to win at jiujitsu." Learn judo techniques that pay off directly in jiujitsu matches, such as takedown defense and throws. A big hit with our members.</div>
+        <div class="class-schedule">
+          <strong>Once a month</strong> Dates announced on social media and LINE
+        </div>
+        <div class="class-price">
+          <span class="class-price-num" style="font-size:16px;">Free for members / ¥2,000 for outside visitors</span>
+        </div>
+      </div>
+
+      <!-- プライベート -->
+      <div class="class-card private fade-in">
+        <span class="class-tag">Private</span>
+        <div class="class-name">Private Lessons</div>
+        <div class="class-age">By reservation only / Any gym</div>
+        <div class="class-desc">One-on-one coaching with a black belt instructor. Open to non-members, members of other gyms, and complete beginners.</div>
+        <div class="class-schedule">
+          <strong>Saturday</strong> 10:00–19:00 (by reservation)
+        </div>
+        <div class="class-price">
+          <span class="class-price-num" style="font-size:16px;">Set by each instructor</span>
+        </div>
+        <a href="booking_prototype.html" class="btn-secondary" style="margin-top:16px; font-size:12px; padding:10px 20px;">⚔ Reserve (JA) →</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- =====================================================================
+     Pricing
+     ===================================================================== -->
+<section class="section" id="pricing">
+  <div class="container">
+    <span class="section-label fade-in">Pricing</span>
+    <h2 class="section-title fade-in">Pricing</h2>
+    <p class="section-sub fade-in">Online payment and other payment methods are supported.</p>
+
+    <div class="campaign-box fade-in" style="margin-top:24px; margin-bottom:16px;">
+      <div class="campaign-title">⚔ FREE REGISTRATION FEE CAMPAIGN</div>
+      <div class="campaign-items">
+        <div class="campaign-item"><div><strong style="color:var(--white); font-size:15px;">Registration fee ¥10,000 → FREE</strong><br><span style="font-size:13px; color:var(--muted);">A campaign to celebrate the launch of our morning class. Open to the first 20 people who join by January 31, 2027.</span></div></div>
+      </div>
+    </div>
+
+    <!-- ペア入会金半額: 入会金無料キャンペーン終了後(2027-02-01)に自動再開 -->
+    <div class="campaign-box fade-in" data-resume-from="2027-02-01" style="display:none; margin-top:24px; margin-bottom:40px;">
+      <div style="position:absolute; right:-20px; top:50%; transform:translateY(-50%) rotate(90deg); font-family:var(--font-en); font-size:60px; color:rgba(196,30,30,0.06); line-height:1; pointer-events:none;">PAIR</div>
+      <div class="campaign-title">⚔ Join together with a friend or sibling</div>
+      <div class="campaign-items">
+        <div class="campaign-item">
+          <div>
+            <strong style="color:var(--white); font-size:15px;">Half-price registration for both of you</strong><br>
+            <span style="font-size:13px; color:var(--muted);">When two or more people join at the same time — friends, siblings, parent and child, anyone — the registration fee is half price (¥5,000) per person.</span>
+          </div>
+        </div>
+      </div>
+      <div style="font-size:12px; color:var(--muted); margin-top:16px;">*Applies when two or more people join at the same time. Please contact us for details.</div>
+    </div>
+
+    <div class="pricing-grid">
+      <div class="price-card fade-in">
+        <span class="price-card-tag">Registration</span>
+        <div class="price-card-name">Registration</div>
+        <div class="price-card-age">All categories / first time only</div>
+        <div class="price-card-amount">
+          <span class="price-main">10,000</span>
+          <span class="price-unit">yen (tax incl.)</span>
+        </div>
+        <div class="price-divider"></div>
+        <div class="price-features">
+          <div class="price-feature">Required only once</div>
+          <div class="price-feature">Not required when rejoining</div>
+          <div class="price-feature">Not required for Kids C</div>
+        </div>
+      </div>
+
+      <div class="price-card featured fade-in">
+        <span class="price-card-tag">Adult</span>
+        <div class="price-card-name">Adult</div>
+        <div class="price-card-age">Ages 16+</div>
+        <div class="price-card-amount">
+          <span class="price-main">9,900</span>
+          <span class="price-unit">yen / month (tax incl.)</span>
+        </div>
+        <div class="price-divider"></div>
+        <div class="price-features">
+          <div class="price-feature">Beginners to competitors</div>
+          <div class="price-feature">Weekday evenings &amp; Sundays</div>
+          <div class="price-feature">Belt promotion fee ¥20,000 (about once every 2 years)</div>
+        </div>
+      </div>
+
+      <div class="price-card fade-in">
+        <span class="price-card-tag">Kids A / B</span>
+        <div class="price-card-name">Kids A / B</div>
+        <div class="price-card-age">Ages 9–15</div>
+        <div class="price-card-amount">
+          <span class="price-main">7,700</span>
+          <span class="price-unit">yen / month (tax incl.)</span>
+        </div>
+        <div class="price-divider"></div>
+        <div class="price-features">
+          <div class="price-feature">Belt promotion system</div>
+          <div class="price-feature">Age-based classes</div>
+          <div class="price-feature">Belt promotion fee ¥8,000 (once a year)</div>
+        </div>
+      </div>
+
+      <div class="price-card fade-in">
+        <span class="price-card-tag">Kids C</span>
+        <div class="price-card-name">Kids C</div>
+        <div class="price-card-age">Ages 6–8 / pay per class</div>
+        <div class="price-card-amount">
+          <span class="price-main">1,500</span>
+          <span class="price-unit">yen / class (tax incl.)</span>
+        </div>
+        <div class="price-divider"></div>
+        <div class="price-features">
+          <div class="price-feature">No registration fee</div>
+          <div class="price-feature">No gi needed</div>
+          <div class="price-feature">Drop in any time</div>
+        </div>
+      </div>
+
+      <div class="price-card fade-in">
+        <span class="price-card-tag">Visitor</span>
+        <div class="price-card-name">Visitor</div>
+        <div class="price-card-age">Joining regular classes</div>
+        <div class="price-card-amount">
+          <span class="price-main" style="font-size:24px;">1,000–2,000</span>
+          <span class="price-unit">yen / class (tax incl.)</span>
+        </div>
+        <div class="price-divider"></div>
+        <div class="price-features">
+          <div class="price-feature">Age 15 and under: ¥1,000 / class</div>
+          <div class="price-feature">Age 16 and over: ¥2,000 / class</div>
+          <div class="price-feature">Visiting practitioners &amp; trials welcome</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- キャンペーン -->
+  </div>
+</section>
+
+<!-- =====================================================================
+     Q&A
+     ===================================================================== -->
+<section class="section" id="qa" style="background: var(--gray);">
+  <div class="container">
+    <span class="section-label fade-in">FAQ</span>
+    <h2 class="section-title fade-in">Frequently Asked Questions</h2>
+
+    <div class="qa-list">
+      <div class="qa-item fade-in">
+        <div class="qa-question" onclick="toggleQA(this)">
+          <span class="qa-q-text">Are classes taught in English?</span>
+          <span class="qa-q-icon">+</span>
+        </div>
+        <div class="qa-answer">Classes are taught mainly in Japanese, but jiujitsu is very visual and our instructors can communicate in English and Portuguese too. Foreign visitors and residents are welcome — just let us know when you contact us.</div>
+      </div>
+      <div class="qa-item fade-in">
+        <div class="qa-question" onclick="toggleQA(this)">
+          <span class="qa-q-text">I have no martial arts experience at all. Is that okay?</span>
+          <span class="qa-q-icon">+</span>
+        </div>
+        <div class="qa-answer">Yes, absolutely. Most of our members start with no experience. We teach the fundamentals carefully, so you can begin with confidence even if you have never done a martial art.</div>
+      </div>
+      <div class="qa-item fade-in">
+        <div class="qa-question" onclick="toggleQA(this)">
+          <span class="qa-q-text">I'm not confident about my fitness. Can I keep up?</span>
+          <span class="qa-q-icon">+</span>
+        </div>
+        <div class="qa-answer">Yes. You don't need to go all-out from the start — you can train at a pace that suits you. Your fitness will build naturally as you keep going.</div>
+      </div>
+      <div class="qa-item fade-in">
+        <div class="qa-question" onclick="toggleQA(this)">
+          <span class="qa-q-text">Does jiujitsu hurt? I'm worried about injuries.</span>
+          <span class="qa-q-icon">+</span>
+        </div>
+        <div class="qa-answer">Jiujitsu has no striking (no punching or kicking). If you "tap" to signal you give up, your partner always stops. When beginners train together, we coach in a way that keeps the risk of injury to a minimum.</div>
+      </div>
+      <div class="qa-item fade-in">
+        <div class="qa-question" onclick="toggleQA(this)">
+          <span class="qa-q-text">How old do I have to be to start? Is there an upper limit?</span>
+          <span class="qa-q-icon">+</span>
+        </div>
+        <div class="qa-answer">Kids C is open from age 6. For adults there is no upper age limit — many people start in their 40s and 50s.</div>
+      </div>
+      <div class="qa-item fade-in">
+        <div class="qa-question" onclick="toggleQA(this)">
+          <span class="qa-q-text">Do I need a gi (uniform)?</span>
+          <span class="qa-q-icon">+</span>
+        </div>
+        <div class="qa-answer">Not at first. You can join in a T-shirt and shorts or other comfortable clothes. Buy a gi once you decide to continue. Kids C does not require a gi.</div>
+      </div>
+      <div class="qa-item fade-in">
+        <div class="qa-question" onclick="toggleQA(this)">
+          <span class="qa-q-text">Can I just come and watch?</span>
+          <span class="qa-q-icon">+</span>
+        </div>
+        <div class="qa-answer">Yes, just watching is welcome. You can see the atmosphere of a real class before deciding whether to start. Please contact us first by Instagram DM or LINE.</div>
+      </div>
+      <div class="qa-item fade-in">
+        <div class="qa-question" onclick="toggleQA(this)">
+          <span class="qa-q-text">I belong to another gym. Can I join in?</span>
+          <span class="qa-q-icon">+</span>
+        </div>
+        <div class="qa-answer">You are welcome. The Sunday open mat is open to anyone regardless of gym (¥2,000 per session), and private lessons are available whatever gym you belong to. Visiting practitioners are very welcome.</div>
+      </div>
+      <div class="qa-item fade-in">
+        <div class="qa-question" onclick="toggleQA(this)">
+          <span class="qa-q-text">Can women take part?</span>
+          <span class="qa-q-icon">+</span>
+        </div>
+        <div class="qa-answer">Of course. Jiujitsu is a sport where you improve through technique, regardless of size or strength. We have built an environment where women can join with peace of mind.</div>
+      </div>
+      <div class="qa-item fade-in">
+        <div class="qa-question" onclick="toggleQA(this)">
+          <span class="qa-q-text">How can I contact you?</span>
+          <span class="qa-q-icon">+</span>
+        </div>
+        <div class="qa-answer">Please reach out by Instagram DM (@jiujitsu_guild), LINE, or email (jiujitsu.guild@gmail.com). Trial bookings, visits, questions — anything is fine.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     Access
+     ===================================================================== -->
+<section class="section" id="access">
+  <div class="container">
+    <span class="section-label fade-in">Access</span>
+    <h2 class="section-title fade-in">Access</h2>
+
+    <div class="access-grid">
+      <div class="access-info fade-in">
+        <div class="access-item">
+          <div class="access-icon">📍</div>
+          <div>
+            <div class="access-label">Address</div>
+            <div class="access-value">
+              13-2 Yoshikawa-cho, Toyohashi, Aichi, Japan<br>
+              <span style="font-size:13px; color:var(--muted);">Search "柔術ギルド" or "Jiujitsu Guild" on Google Maps</span>
+            </div>
+          </div>
+        </div>
+        <div class="access-item">
+          <div class="access-icon">🕐</div>
+          <div>
+            <div class="access-label">Opening Hours</div>
+            <div class="access-value">
+              Weekdays (Mon–Fri) 10:15–12:45 / 18:30–23:00<br>
+              Mon, Wed &amp; Fri 22:00–22:40 Free sparring<br>
+              Sunday 10:00–20:30<br>
+              Saturday: private lessons only (by reservation)
+            </div>
+          </div>
+        </div>
+        <div class="access-item">
+          <div class="access-icon">🚗</div>
+          <div>
+            <div class="access-label">Parking</div>
+            <div class="access-value">
+              About 12 spaces on site<br>
+              <span style="font-size:13px; color:var(--muted);">Do not park in the hatched area (in front of the neighboring house)</span>
+              <img src="images/parking-map.jpg" alt="Jiujitsu Guild parking map. About 12 spaces in front of the gym; the hatched area in front of the neighboring house is no parking" loading="lazy" style="display:block; width:100%; max-width:420px; margin-top:10px; border-radius:8px; border:1px solid var(--border);">
+              <div style="margin-top:14px;"><strong>Second parking lot (5 spaces)</strong></div>
+              <span style="font-size:13px; color:var(--muted);">Spaces G, H, I, J and K / look for the traffic cones behind / about a 3-minute walk to the gym</span><br>
+              <a href="https://maps.app.goo.gl/ADUZKG3AEdo4qv7q6" target="_blank" rel="noopener" style="font-size:13px; color:var(--red);">Open the second parking lot on Google Maps →</a>
+            </div>
+          </div>
+        </div>
+        <div class="access-item">
+          <div class="access-icon">📅</div>
+          <div>
+            <div class="access-label">Closed</div>
+            <div class="access-value">Saturdays (except private lessons)</div>
+          </div>
+        </div>
+        <div class="access-item">
+          <div class="access-icon">📱</div>
+          <div>
+            <div class="access-label">Contact</div>
+            <div class="access-value">
+              Instagram DM: <a href="https://www.instagram.com/jiujitsu_guild" target="_blank" style="color:var(--red);">@jiujitsu_guild</a><br>
+              Email: <a href="mailto:jiujitsu.guild@gmail.com" style="color:var(--red);">jiujitsu.guild@gmail.com</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fade-in">
+        <p style="font-size:12px; color:var(--muted); margin-top:10px; text-align:center;">
+          13-2 Yoshikawa-cho, Toyohashi, Aichi, Japan<br>
+          <a href="https://www.google.com/maps/search/柔術ギルド/@34.7731,137.3684,17z" target="_blank" style="color:var(--red);">Open in Google Maps →</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     Contact / CTA
+     ===================================================================== -->
+<section class="contact-section" id="contact">
+  <div class="container" style="position:relative; z-index:1;">
+    <div class="fade-in">
+      <h2 class="contact-title">Start by Visiting</h2>
+      <p class="contact-sub">
+        Book a trial or ask a question via LINE, Instagram or email.<br>
+        Just coming to watch is more than welcome.
+      </p>
+
+      <!-- LINEメイン + QRコード -->
+      <div style="display:flex; align-items:center; justify-content:center; gap:40px; flex-wrap:wrap; margin-bottom:32px;">
+        <div style="text-align:center;">
+          <div style="background:rgba(255,255,255,0.06); border:1px solid rgba(6,199,85,0.3); border-radius:12px; padding:24px 28px; display:inline-block;">
+            <img src="line-qr.jpg"
+                 alt="LINE QR code"
+                 style="width:180px; height:180px; object-fit:cover; border-radius:8px; display:block; margin:0 auto 12px;">
+            <div style="font-family:var(--font-en); font-size:13px; letter-spacing:3px; color:#06C755;">SCAN TO ADD</div>
+            <div style="font-size:12px; color:var(--muted); margin-top:4px;">Scan with your camera</div>
+          </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:14px; align-items:flex-start;">
+          <div style="font-size:14px; color:var(--muted); margin-bottom:4px;">Add us on LINE</div>
+          <a href="https://line.me/ti/p/BVePeGKQuA" target="_blank" class="btn-line" style="font-size:18px; padding:18px 40px;">
+            Add us on LINE
+          </a>
+          <div style="font-size:12px; color:var(--muted);">Trial bookings, visits, questions — anything goes</div>
+          <a href="https://www.instagram.com/jiujitsu_guild" target="_blank" class="btn-instagram">
+            📸 Instagram @jiujitsu_guild
+          </a>
+          <a href="mailto:jiujitsu.guild@gmail.com" class="btn-instagram">
+            ✉ jiujitsu.guild@gmail.com
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     Footer
+     ===================================================================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-logo">JIUJITSU <span>GUILD</span></div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#classes">Classes</a>
+        <a href="#pricing">Pricing</a>
+        <a href="instructors.html">Instructors</a>
+        <a href="#qa">FAQ</a>
+        <a href="#access">Access</a>
+        <a href="https://www.instagram.com/jiujitsu_guild" target="_blank">Instagram</a>
+      </div>
+    </div>
+    <div class="footer-copy">© 2026 JIUJITSU GUILD. All rights reserved. | Toyohashi, Aichi, Japan</div>
+  </div>
+</footer>
+
+<!-- フローティングCTA（モバイル） -->
+<div class="floating-cta">
+  <a href="#contact">⚔ Book a Trial Class</a>
+</div>
+
+<script>
+// =====================================================================
+// ナビゲーション - ハンバーガーメニュー
+// =====================================================================
+function toggleMenu() {
+  const menu = document.getElementById('navMobile');
+  menu.classList.toggle('open');
+}
+
+// =====================================================================
+// Q&A アコーディオン
+// =====================================================================
+function toggleQA(el) {
+  const item = el.parentElement;
+  const isOpen = item.classList.contains('open');
+  // 全部閉じる
+  document.querySelectorAll('.qa-item').forEach(q => q.classList.remove('open'));
+  // クリックしたものを開く（すでに開いていれば閉じる）
+  if (!isOpen) item.classList.add('open');
+}
+
+// =====================================================================
+// スクロールアニメーション
+// =====================================================================
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+// =====================================================================
+// ナビゲーション スクロール時スタイル変更
+// =====================================================================
+window.addEventListener('scroll', () => {
+  const nav = document.querySelector('.nav');
+  if (window.scrollY > 50) {
+    nav.style.borderBottomColor = 'var(--border)';
+  }
+});
+</script>
+
+<script>
+/* 一時停止中の告知：data-resume-from の日付(日本時間0:00)になると自動で表示される */
+(function(){
+  try {
+    document.querySelectorAll('[data-resume-from]').forEach(function(el){
+      if (Date.now() >= Date.parse(el.getAttribute('data-resume-from') + 'T00:00:00+09:00')) el.style.display = '';
+    });
+  } catch(e) {}
+})();
+</script>
+</body>
+</html>
