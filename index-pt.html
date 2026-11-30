@@ -789,6 +789,107 @@ body::before {
   .hero-stats { gap: 24px; }
   .campaign-box { padding: 24px; }
 }
+/* ===== 体験導線・スケジュール表・短縮レイアウト ===== */
+.reassure{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}
+.reassure span{border:1px solid var(--border);background:var(--gray);border-radius:40px;padding:6px 14px;font-size:13px;color:var(--white)}
+.reassure span::before{content:"✓ ";color:var(--red);font-weight:700}
+.btn-line-lg{display:inline-flex;align-items:center;gap:10px;background:#06C755;color:#fff;padding:14px 28px;border-radius:4px;font-weight:700;font-size:15px;text-decoration:none}
+.btn-line-lg:hover{opacity:.85}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.news-list{list-style:none;margin-top:32px;border-top:1px solid var(--border)}
+.news-list li{display:flex;gap:20px;padding:16px 4px;border-bottom:1px solid var(--border);font-size:14px;align-items:baseline;flex-wrap:wrap}
+.news-date{font-family:var(--font-en);letter-spacing:2px;color:var(--red);min-width:96px}
+.news-tag{font-size:11px;border:1px solid var(--red-dim);color:#ff6b6b;border-radius:2px;padding:1px 8px}
+.sched-wrap{overflow-x:auto;margin-top:32px}
+.sched{width:100%;min-width:640px;border-collapse:collapse;font-size:13px}
+.sched th,.sched td{border:1px solid var(--border);padding:10px 8px;text-align:center;vertical-align:top}
+.sched th{background:var(--gray-2);font-family:var(--font-en);letter-spacing:2px;color:var(--muted);font-weight:400}
+.sched th.time{width:70px}
+.cls{display:block;border-radius:3px;padding:6px 4px;margin:2px 0;font-size:12px;line-height:1.4}
+.cls small{display:block;color:rgba(255,255,255,.7);font-size:11px}
+.c-morning{background:rgba(196,30,30,.35);border:1px solid var(--red)}
+.c-adult{background:var(--gray-3)}
+.c-kids{background:rgba(255,255,255,.12)}
+.c-open{background:rgba(196,30,30,.15);border:1px dashed var(--red-dim)}
+.sched-note{font-size:12px;color:var(--muted);margin-top:12px}
+.map-embed{margin-top:20px;border:1px solid var(--border);border-radius:4px;overflow:hidden}
+.map-embed iframe{width:100%;height:320px;border:0;filter:grayscale(.3) invert(.92) hue-rotate(180deg)}
+.sticky-cta{display:none}
+@media(max-width:768px){
+ .sticky-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:120;gap:8px;padding:10px 12px;background:rgba(10,10,10,.96);border-top:1px solid var(--border)}
+ .sticky-cta a{flex:1;text-align:center;padding:13px 6px;border-radius:4px;font-weight:700;font-size:14px;text-decoration:none;color:#fff}
+ .sticky-cta .l{background:#06C755}.sticky-cta .k{background:var(--red)}
+ body{padding-bottom:70px}
+}
+
+.txt-link{color:var(--muted);font-size:14px;text-decoration:none;border-bottom:1px solid var(--border);padding-bottom:2px}
+.txt-link:hover{color:var(--white)}
+.room{position:relative;z-index:1;margin:40px 0 0;overflow:hidden}
+.room img{display:block;width:100%;height:clamp(240px,42vw,420px);object-fit:cover}
+.room-copy{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:0 max(16px,8vw);background:linear-gradient(90deg,rgba(10,10,10,.78),rgba(10,10,10,.15) 70%)}
+.room-en{font-family:var(--font-en);letter-spacing:6px;color:#ff6b6b;font-size:12px}
+.room-jp{font-size:clamp(22px,4.4vw,38px);font-weight:900;line-height:1.4;margin:8px 0}
+.room-sub{font-size:13px;color:#ddd}
+.light{background:#F7F5F3;color:#111;position:relative;z-index:1}
+.light .section-title{color:#111}
+.light .sched th{background:#EAE6E3;color:#555;border-color:#d6d1cd}
+.light .sched td{border-color:#d6d1cd}
+.light .cls small{color:rgba(0,0,0,.6)}
+.light .c-morning{background:#C41E1E;color:#fff;border-color:#C41E1E}
+.light .c-morning small{color:rgba(255,255,255,.85)}
+.light .c-adult{background:#222;color:#fff}.light .c-adult small{color:rgba(255,255,255,.75)}
+.light .c-kids{background:#fff;border:1px solid #cfc9c5;color:#111}
+.light .c-open{background:#fff;border:1px dashed #C41E1E;color:#111}
+.light .sched-note{color:#555}
+
+.ph{margin:0;position:relative;overflow:hidden;border-radius:4px;border:1px solid var(--border);background:var(--gray)}
+.ph img{display:block;width:100%;height:100%;object-fit:cover}
+.ph figcaption{position:absolute;left:0;right:0;bottom:0;padding:18px 12px 8px;font-size:12px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.7))}
+.ph-wide{margin-top:32px}.ph-wide img{height:auto;aspect-ratio:2.2/1}
+.ph-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:12px;margin-top:12px}
+.ph-grid .ph img{aspect-ratio:3/4}.ph-grid .ph:first-child img{aspect-ratio:auto;min-height:100%}
+@media(max-width:700px){.ph-grid{grid-template-columns:1fr 1fr}.ph-grid .ph:first-child{grid-column:1/-1}.ph-grid .ph:first-child img{aspect-ratio:2/1;min-height:0}.ph-wide img{aspect-ratio:1.6/1}}
+
+.split{position:relative;z-index:1;padding:64px 0}
+.split-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center}
+.split-in.rev{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.split .ph img{aspect-ratio:3/4;object-fit:cover;height:auto;max-height:520px}
+.split-title{font-size:clamp(22px,3.4vw,32px);font-weight:900;line-height:1.4;margin:8px 0 14px}
+.split-text p{font-size:14px;color:#ccc;line-height:1.9;margin-bottom:10px}
+.split-text .mini{font-size:11px;color:var(--muted)}
+.split-links{display:flex;gap:20px;flex-wrap:wrap;margin-top:14px}
+.kid-photos{display:grid;grid-template-columns:1.5fr 1fr;gap:12px}
+.kid-photos .ph img{aspect-ratio:auto;height:100%;max-height:none}
+.kid-photos .ph:first-child img{aspect-ratio:4/3}
+.kid-photos .kc img{aspect-ratio:3/5}
+.people{position:relative;z-index:1;overflow:hidden}
+.people img{display:block;width:100%;height:clamp(260px,46vw,520px);object-fit:cover;object-position:center 35%}
+.people-copy{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:0 max(16px,8vw) 28px;background:linear-gradient(0deg,rgba(10,10,10,.82),rgba(10,10,10,0) 60%)}
+@media(max-width:700px){.split-in,.split-in.rev{grid-template-columns:1fr}.split .ph img{max-height:380px}.split-in.rev .split-text{order:-1}}
+
+details.more{margin-top:20px;border:1px solid var(--border);border-radius:4px;background:var(--gray)}
+details.more>summary{cursor:pointer;padding:14px 18px;font-size:14px;color:var(--white);list-style:none}
+details.more>summary::after{content:"＋";float:right;color:var(--red)}
+details.more[open]>summary::after{content:"－"}
+details.more>*:not(summary){margin:0 18px 18px}
+.classes-grid.compact .class-desc{display:none}
+.classes-grid.compact .class-card{padding-top:20px;padding-bottom:20px}
+#classes{padding:56px 0}#pricing{padding:56px 0}#about{padding:56px 0}
+.price-table-wrap{overflow-x:auto;margin-top:24px}
+.price-table{width:100%;border-collapse:collapse;font-size:14px}
+.price-table th,.price-table td{border-bottom:1px solid var(--border);padding:14px 10px;text-align:left;vertical-align:top}
+.price-table th{font-weight:500;color:var(--muted);width:36%}
+.price-table td b{display:block;font-size:17px;color:var(--white)}
+.price-table td small{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+.split{padding:44px 0}.split .ph img{max-height:380px}
+@media(max-width:700px){#classes,#pricing,#about{padding:40px 0}.split{padding:32px 0}.price-table th{width:auto;display:block;border-bottom:0;padding-bottom:0}.price-table td{display:block}}
+@media(max-width:700px){.classes-grid.compact{grid-template-columns:1fr 1fr!important;gap:10px!important}.classes-grid.compact .class-card{padding:14px 12px!important}.classes-grid.compact .class-name{font-size:15px!important}.classes-grid.compact .class-schedule,.classes-grid.compact .class-age{font-size:11px!important}#news{padding:40px 0 8px!important}.news-list li{padding:12px 2px}}
+
+.hero-catch{font-size:clamp(18px,3vw,26px);font-weight:900;margin:20px 0 0;line-height:1.5}
+.split-in.one{grid-template-columns:1fr!important}
+.split-in.one .split-text{max-width:680px}
+.c-spar{background:transparent;border:1px dashed var(--red-dim)}
+.light .c-spar{background:#fff;border:1px dashed #C41E1E;color:#111}
 </style>
 </head>
 <body>
@@ -845,15 +946,14 @@ body::before {
         JIUJITSU
         <span class="hero-title-red">GUILD</span>
       </h1>
+      <p class="hero-catch">Queremos ser o melhor lugar pra treinar jiu-jitsu brasileiro em Toyohashi.</p>
       <p class="hero-sub">
         Onde quem tem técnica se conecta, e a técnica fala mais alto.<br>
         Uma academia especializada em Jiu-Jitsu em Toyohashi.<br>
         Do iniciante ao competidor, dos 6 anos até adultos.
       </p>
-      <div class="hero-btns">
-        <a href="#contact" class="btn-primary">⚔ Agendar Aula Experimental</a>
-        <a href="#classes" class="btn-secondary">Ver Turmas →</a>
-      </div>
+      <div class="reassure"><span>Pode vir só pra conhecer</span><span>Iniciantes bem-vindos</span></div>
+      <div class="hero-btns"><a href="https://line.me/ti/p/BVePeGKQuA" target="_blank" class="btn-line-lg">Agendar visita pelo LINE</a><a href="#classes" class="txt-link">Ver Turmas →</a></div>
 
     </div>
   </div>
@@ -907,7 +1007,7 @@ body::before {
           um lugar em Toyohashi onde as pessoas se encontram pela técnica, além de qualquer academia de origem.
           Essa filosofia se concretiza no nosso Open Mat de domingo, aberto não só para o jiu-jitsu, mas também para judô, MMA e outras modalidades.
         </p>
-        <div class="about-values">
+        <details class="more"><summary>Nossos quatro valores</summary><div class="about-values">
           <div class="value-item">
             <div class="value-num">01</div>
             <div class="value-text"><h4>Abertura</h4><p>Bem-vindos os treinos com pessoas de diferentes origens e experiências.</p></div>
@@ -924,7 +1024,7 @@ body::before {
             <div class="value-num">04</div>
             <div class="value-text"><h4>Constância</h4><p>Valorizamos mais a constância silenciosa do que o momento de destaque.</p></div>
           </div>
-        </div>
+        </div></details>
       </div>
       <div class="fade-in">
         <div class="about-quote-box">
@@ -973,19 +1073,7 @@ body::before {
 <!-- =====================================================================
      Athletes（試合の記録・アルバム。写真データはJP版と共有）
      ===================================================================== -->
-<section class="section" id="gallery">
-  <div class="container">
-    <span class="section-label">Gallery</span>
-    <h2 class="section-title">Dia a dia no tatame</h2>
-    <div class="divider"><div class="divider-line"></div><div class="divider-dot"></div></div>
-    <p class="section-sub">
-      O dia a dia do Jiujitsu Guild, direto do tatame.
-      <a href="facility.html?lang=pt" style="color:var(--red); text-decoration:none; white-space:nowrap;">Veja fotos das instalações →</a>
-    </p>
-
-    <div class="album-grid" id="albumGrid"></div>
-  </div>
-</section>
+<div id="albumGrid" hidden></div>
 
 <!-- ライトボックス（拡大表示） -->
 <div class="lightbox-overlay" id="lightboxOverlay" onclick="if(event.target===this) closeLightbox()">
@@ -1053,6 +1141,18 @@ document.addEventListener('keydown', (e) => {
 <!-- =====================================================================
      Classes
      ===================================================================== -->
+<section class="room" id="room">
+ <img src="images/facility/mat-01.jpg" alt="A área de tatame do Jiujitsu Guild: um salão amplo com tatame e paredes brancas">
+ <div class="room-copy"><p class="room-en">THE MAT</p><p class="room-jp">Queremos ser o melhor lugar<br>de Toyohashi pra se apaixonar<br>pelo jiu-jitsu brasileiro.</p><p class="room-sub">Uma das maiores áreas de tatame de Toyohashi: 100㎡ de tatame branco.</p></div>
+</section>
+<section class="section light" id="schedule" style="padding:64px 0 56px;">
+ <div class="container">
+  <span class="section-label">Schedule</span>
+  <h2 class="section-title">Horários da Semana</h2>
+  <div class="sched-wrap"><table class="sched"><tr><th class="time"></th><th>Seg</th><th>Ter</th><th>Qua</th><th>Qui</th><th>Sex</th><th>Sáb</th><th>Dom</th></tr><tr><th class="time">Manhã</th><td><span class="cls c-morning">Aula da Manhã<small>10:45–12:15</small></span></td><td><span class="cls c-morning">Aula da Manhã<small>10:45–12:15</small></span></td><td><span class="cls c-morning">Aula da Manhã<small>10:45–12:15</small></span></td><td><span class="cls c-morning">Aula da Manhã<small>10:45–12:15</small></span></td><td><span class="cls c-morning">Aula da Manhã<small>10:45–12:15</small></span></td><td><span class="cls c-open">Particular<small>10:00–19:00 com reserva</small></span></td><td><span class="cls c-kids">Kids A<small>10:30–11:30</small></span></td></tr><tr><th class="time">Tarde</th><td></td><td></td><td></td><td></td><td></td><td></td><td><span class="cls c-kids">Kids C<small>13:00–14:00</small></span><span class="cls c-open">Open Mat<small>14:30–17:30</small></span></td></tr><tr><th class="time">Noite</th><td><span class="cls c-kids">Kids B<small>19:00–20:00</small></span><span class="cls c-adult">Adulto<small>20:30–22:00</small></span><span class="cls c-spar">Sparring livre<small>22:00–22:40</small></span></td><td><span class="cls c-kids">Kids A<small>19:00–20:00</small></span><span class="cls c-adult">Adulto<small>20:30–22:00</small></span></td><td><span class="cls c-kids">Kids B<small>19:00–20:00</small></span><span class="cls c-adult">Adulto<small>20:30–22:00</small></span><span class="cls c-spar">Sparring livre<small>22:00–22:40</small></span></td><td><span class="cls c-kids">Kids A<small>19:00–20:00</small></span><span class="cls c-adult">Adulto<small>20:30–22:00</small></span></td><td><span class="cls c-kids">Kids B<small>19:00–20:00</small></span><span class="cls c-adult">Adulto<small>20:30–22:00</small></span><span class="cls c-spar">Sparring livre<small>22:00–22:40</small></span></td><td></td><td><span class="cls c-adult">Adulto<small>18:00–20:00</small></span></td></tr></table></div>
+  <p class="sched-note">A aula da manhã começa em 4 de janeiro de 2027. A aula de judô é 1x por mês (data divulgada nas redes e no LINE). Nas turmas infantis, pode vir só pra assistir.</p>
+ </div>
+</section>
 <section class="section" id="classes" style="background: var(--gray);">
   <div class="container">
     <span class="section-label fade-in">Classes</span>
@@ -1060,9 +1160,7 @@ document.addEventListener('keydown', (e) => {
     <p class="section-sub fade-in">Dos 6 anos até adultos, temos turmas adequadas para cada idade e objetivo.</p>
     <p class="section-sub fade-in" style="margin-top:8px; color:var(--red);">Para as turmas infantis, uma visita para conhecer já é bem-vinda. Venha ver o clima do tatame de perto.</p>
 
-    <div class="classes-grid">
-      <!-- Aula da manhã (a partir de 4/1/2027) -->
-      <div class="class-card morning fade-in">
+    <div class="classes-grid compact"><div class="class-card morning fade-in">
         <span class="class-tag">Manhã</span>
         <div class="class-name">Aula da Manhã</div>
         <div class="class-age">A partir de 16 anos ／ Iniciante ao competidor ／ Começa em 4 de janeiro de 2027</div>
@@ -1070,10 +1168,7 @@ document.addEventListener('keydown', (e) => {
         <div class="class-schedule">
           <strong>Dias úteis (seg-sex)</strong> 10:45-12:15
         </div>
-      </div>
-
-      <!-- アダルト -->
-      <div class="class-card adult fade-in">
+      </div><div class="class-card adult fade-in">
         <span class="class-tag">Adulto</span>
         <div class="class-name">Turma Adulto</div>
         <div class="class-age">A partir de 16 anos ／ Iniciante ao competidor</div>
@@ -1086,10 +1181,7 @@ document.addEventListener('keydown', (e) => {
           <span class="class-price-num">9.900</span>
           <span class="class-price-unit">ienes / mês (com imposto)</span>
         </div>
-      </div>
-
-      <!-- キッズA -->
-      <div class="class-card kids-a fade-in">
+      </div><div class="class-card kids-a fade-in">
         <span class="class-tag">Kids A</span>
         <div class="class-name">Turma Kids A</div>
         <div class="class-age">9 a 12 anos</div>
@@ -1102,10 +1194,7 @@ document.addEventListener('keydown', (e) => {
           <span class="class-price-num">7.700</span>
           <span class="class-price-unit">ienes / mês (com imposto)</span>
         </div>
-      </div>
-
-      <!-- キッズB -->
-      <div class="class-card kids-b fade-in">
+      </div><div class="class-card kids-b fade-in">
         <span class="class-tag">Kids B</span>
         <div class="class-name">Turma Kids B</div>
         <div class="class-age">13 a 15 anos</div>
@@ -1117,10 +1206,7 @@ document.addEventListener('keydown', (e) => {
           <span class="class-price-num">7.700</span>
           <span class="class-price-unit">ienes / mês (com imposto)</span>
         </div>
-      </div>
-
-      <!-- キッズC -->
-      <div class="class-card kids-c fade-in">
+      </div><div class="class-card kids-c fade-in">
         <span class="class-tag">Kids C</span>
         <div class="class-name">Turma Kids C</div>
         <div class="class-age">6 a 8 anos ／ Aula avulsa</div>
@@ -1132,10 +1218,7 @@ document.addEventListener('keydown', (e) => {
           <span class="class-price-num">1.500</span>
           <span class="class-price-unit">ienes / aula (com imposto) sem matrícula</span>
         </div>
-      </div>
-
-      <!-- オープンマット -->
-      <div class="class-card open fade-in">
+      </div></div><details class="more"><summary>Open Mat, Judô e Aula Particular</summary><div class="classes-grid compact"><div class="class-card open fade-in">
         <span class="class-tag">Open Mat</span>
         <div class="class-name">Guild Open Mat</div>
         <div class="class-age">Sem restrição de academia ／ Todos os níveis</div>
@@ -1146,10 +1229,7 @@ document.addEventListener('keydown', (e) => {
         <div class="class-price">
           <span class="class-price-num" style="font-size:16px;">Grátis p/ membros ／ ¥2.000 visitantes</span>
         </div>
-      </div>
-
-      <!-- 柔道クラス（マンスリー） -->
-      <div class="class-card judo fade-in">
+      </div><div class="class-card judo fade-in">
         <span class="class-tag">Mensal</span>
         <div class="class-name">Aula de Judô</div>
         <div class="class-age">Sem restrição de faixa ou idade ／ Sem restrição de academia</div>
@@ -1160,10 +1240,7 @@ document.addEventListener('keydown', (e) => {
         <div class="class-price">
           <span class="class-price-num" style="font-size:16px;">Grátis p/ membros ／ ¥2.000 visitantes</span>
         </div>
-      </div>
-
-      <!-- プライベート -->
-      <div class="class-card private fade-in">
+      </div><div class="class-card private fade-in">
         <span class="class-tag">Particular</span>
         <div class="class-name">Aula Particular</div>
         <div class="class-age">Somente com reserva ／ Sem restrição de academia</div>
@@ -1175,8 +1252,7 @@ document.addEventListener('keydown', (e) => {
           <span class="class-price-num" style="font-size:16px;">Valor com o instrutor</span>
         </div>
         <a href="booking_prototype.html" class="btn-secondary" style="margin-top:16px; font-size:12px; padding:10px 20px;">⚔ Reservar →</a>
-      </div>
-    </div>
+      </div></div></details>
 
   </div>
 </section>
@@ -1184,18 +1260,23 @@ document.addEventListener('keydown', (e) => {
 <!-- =====================================================================
      Pricing
      ===================================================================== -->
+<section class="split kids" id="kids-photo">
+ <div class="container split-in rev one">
+  <div class="split-text">
+   <span class="section-label">Kids</span>
+   <h2 class="split-title">Crianças: pode vir só pra assistir.</h2>
+   <p>A turma Kids C começa aos 6 anos. Não precisa de kimono, roupa confortável já serve. Venha ver o clima do tatame primeiro.</p>
+   <div class="cta-row"><a href="https://line.me/ti/p/BVePeGKQuA" target="_blank" class="btn-line-lg">Agendar visita pelo LINE</a></div>
+  </div>
+ </div>
+</section>
 <section class="section" id="pricing">
   <div class="container">
     <span class="section-label fade-in">Pricing</span>
     <h2 class="section-title fade-in">Valores</h2>
     <p class="section-sub fade-in">Aceitamos pagamento online e outras formas de pagamento.</p>
 
-    <div class="campaign-box fade-in" style="margin-top:24px; margin-bottom:16px;">
-      <div class="campaign-title">⚔ Matrícula grátis — 20 primeiras pessoas, até 31/1/2027</div>
-      <div class="campaign-items">
-        <div class="campaign-item"><div><strong style="color:var(--white); font-size:15px;">Matrícula de ¥10.000 por ¥0</strong><br><span style="font-size:13px; color:var(--muted);">Campanha em comemoração às aulas de manhã. Vale pras 20 primeiras pessoas que entrarem durante o período.</span></div></div>
-      </div>
-    </div>
+    
 
     <!-- ペア入会金半額: 入会金無料キャンペーン終了後(2027-02-01)に自動再開 -->
     <div class="campaign-box fade-in" data-resume-from="2027-02-01" style="display:none; margin-top:24px; margin-bottom:40px;">
@@ -1212,87 +1293,7 @@ document.addEventListener('keydown', (e) => {
       <div style="font-size:12px; color:var(--muted); margin-top:16px;">※Válido para matrículas feitas ao mesmo tempo, 2 pessoas ou mais. Entre em contato para mais detalhes.</div>
     </div>
 
-    <div class="pricing-grid">
-      <div class="price-card fade-in">
-        <span class="price-card-tag">Matrícula</span>
-        <div class="price-card-name">Registration</div>
-        <div class="price-card-age">Todas as turmas・somente na 1ª vez</div>
-        <div class="price-card-amount">
-          <span class="price-main">10.000</span>
-          <span class="price-unit">ienes (com imposto)</span>
-        </div>
-        <div class="price-divider"></div>
-        <div class="price-features">
-          <div class="price-feature">Cobrado apenas na primeira vez</div>
-          <div class="price-feature">Não cobrado em caso de retorno</div>
-          <div class="price-feature">Kids C não paga matrícula</div>
-        </div>
-      </div>
-
-      <div class="price-card featured fade-in">
-        <span class="price-card-tag">Adulto</span>
-        <div class="price-card-name">Adult</div>
-        <div class="price-card-age">A partir de 16 anos</div>
-        <div class="price-card-amount">
-          <span class="price-main">9.900</span>
-          <span class="price-unit">ienes / mês (com imposto)</span>
-        </div>
-        <div class="price-divider"></div>
-        <div class="price-features">
-          <div class="price-feature">Do iniciante ao competidor</div>
-          <div class="price-feature">Noites de dias úteis e domingo</div>
-          <div class="price-feature">Taxa de graduação ¥20.000 (aprox. a cada 2 anos)</div>
-        </div>
-      </div>
-
-      <div class="price-card fade-in">
-        <span class="price-card-tag">Kids A・B</span>
-        <div class="price-card-name">Kids A / B</div>
-        <div class="price-card-age">9 a 15 anos</div>
-        <div class="price-card-amount">
-          <span class="price-main">7.700</span>
-          <span class="price-unit">ienes / mês (com imposto)</span>
-        </div>
-        <div class="price-divider"></div>
-        <div class="price-features">
-          <div class="price-feature">Sistema de graduação de faixas</div>
-          <div class="price-feature">Turmas por faixa etária</div>
-          <div class="price-feature">Taxa de graduação ¥8.000 (1x por ano)</div>
-        </div>
-      </div>
-
-      <div class="price-card fade-in">
-        <span class="price-card-tag">Kids C</span>
-        <div class="price-card-name">Kids C</div>
-        <div class="price-card-age">6 a 8 anos・aula avulsa</div>
-        <div class="price-card-amount">
-          <span class="price-main">1.500</span>
-          <span class="price-unit">ienes / aula (com imposto)</span>
-        </div>
-        <div class="price-divider"></div>
-        <div class="price-features">
-          <div class="price-feature">Sem taxa de matrícula</div>
-          <div class="price-feature">Não precisa de kimono</div>
-          <div class="price-feature">Pode vir só às vezes</div>
-        </div>
-      </div>
-
-      <div class="price-card fade-in">
-        <span class="price-card-tag">Visitante</span>
-        <div class="price-card-name">Visitor</div>
-        <div class="price-card-age">Participação nas turmas gerais</div>
-        <div class="price-card-amount">
-          <span class="price-main" style="font-size:24px;">1.000-2.000</span>
-          <span class="price-unit">ienes / aula (com imposto)</span>
-        </div>
-        <div class="price-divider"></div>
-        <div class="price-features">
-          <div class="price-feature">Até 15 anos: ¥1.000 / aula</div>
-          <div class="price-feature">A partir de 16 anos: ¥2.000 / aula</div>
-          <div class="price-feature">Visitantes de outras academias são bem-vindos</div>
-        </div>
-      </div>
-    </div>
+    <div class="price-table-wrap"><table class="price-table"><tr><th>Matrícula (só na 1ª vez, com imposto)</th><td><b>¥10.000</b><small>Grátis na campanha (20 primeiras pessoas). Kids C não paga matrícula</small></td></tr><tr><th>Adulto (a partir de 16 anos)</th><td><b>¥9.900 / mês</b><small>Noites de dias úteis e domingo. Do iniciante ao competidor</small></td></tr><tr><th>Kids A / B (9 a 15 anos)</th><td><b>¥7.700 / mês</b><small>Taxa de graduação ¥8.000 (1x por ano)</small></td></tr><tr><th>Kids C (6 a 8 anos)</th><td><b>¥1.500 / aula</b><small>Sem matrícula, sem kimono, pode vir só às vezes</small></td></tr><tr><th>Visitante</th><td><b>Até 15 anos ¥1.000 / a partir de 16 anos ¥2.000 (por aula)</b><small>Visitantes de outras academias são bem-vindos</small></td></tr></table></div>
 
   </div>
 </section>
@@ -1572,5 +1573,6 @@ window.addEventListener('scroll', () => {
   } catch(e) {}
 })();
 </script>
+<div class="sticky-cta"><a class="l" href="https://line.me/ti/p/BVePeGKQuA" target="_blank">Visita / Aula no LINE</a><a class="k" href="#schedule">Horários</a></div>
 </body>
 </html>
