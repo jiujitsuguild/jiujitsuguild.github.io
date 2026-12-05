@@ -319,6 +319,17 @@ body::before {
   .opening-notice { padding: 24px; }
 }
 
+
+/* NEWS（お知らせ） */
+.news-box { border: 1px solid var(--red-dim); border-left: 3px solid var(--red); border-radius: 4px; padding: 22px 28px; background: rgba(255,255,255,0.02); }
+.news-eyebrow { font-family: var(--font-en); font-size: 14px; letter-spacing: 4px; color: var(--red); margin-bottom: 10px; }
+.news-item { display: block; padding: 6px 0; text-decoration: none; }
+.news-date { font-family: var(--font-en); font-size: 13px; letter-spacing: 2px; color: var(--muted); }
+.news-title { font-size: 16px; font-weight: 700; color: var(--white); line-height: 1.6; margin: 2px 0 4px; }
+.news-text { font-size: 13px; color: var(--muted); line-height: 1.8; }
+.news-more { display: inline-block; margin-top: 6px; font-size: 13px; color: var(--red); }
+@media (max-width: 600px) { .news-box { padding: 18px 18px; } .news-title { font-size: 15px; } }
+
 /* =====================================================================
    MORNING CLASS NOTICE
    ===================================================================== */
@@ -998,6 +1009,19 @@ details.more>*:not(summary){margin:0 18px 18px}
     </div>
   </div>
 </section>
+
+<!-- NEWS（お知らせ） -->
+<div class="container" style="margin: 8px auto 0; position:relative; z-index:1;">
+  <div class="news-box fade-in">
+    <div class="news-eyebrow">NEWS</div>
+    <a class="news-item" href="https://www.instagram.com/jiujitsu_guild" target="_blank" rel="noopener">
+      <div class="news-date">2026.12.03</div>
+      <div class="news-title">[Chuo High School Judo Club × Jiujitsu Guild] Ground-game coaching has begun for the judo club</div>
+      <div class="news-text">Jiujitsu Guild has begun coaching the ground game (ne-waza) of the Chuo High School judo club. Through Brazilian Jiu-Jitsu, we hope to support the club members, and we will keep growing jiu-jitsu and judo in Toyohashi together with the community.</div>
+      <span class="news-more">View on Instagram →</span>
+    </a>
+  </div>
+</div>
 
 <!-- =====================================================================
      Morning Class Announcement（2027年〜 朝クラス開始の告知）

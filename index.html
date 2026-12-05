@@ -315,6 +315,17 @@ body::before {
   .opening-notice { padding: 24px; }
 }
 
+
+/* NEWS（お知らせ） */
+.news-box { border: 1px solid var(--red-dim); border-left: 3px solid var(--red); border-radius: 4px; padding: 22px 28px; background: rgba(255,255,255,0.02); }
+.news-eyebrow { font-family: var(--font-en); font-size: 14px; letter-spacing: 4px; color: var(--red); margin-bottom: 10px; }
+.news-item { display: block; padding: 6px 0; text-decoration: none; }
+.news-date { font-family: var(--font-en); font-size: 13px; letter-spacing: 2px; color: var(--muted); }
+.news-title { font-size: 16px; font-weight: 700; color: var(--white); line-height: 1.6; margin: 2px 0 4px; }
+.news-text { font-size: 13px; color: var(--muted); line-height: 1.8; }
+.news-more { display: inline-block; margin-top: 6px; font-size: 13px; color: var(--red); }
+@media (max-width: 600px) { .news-box { padding: 18px 18px; } .news-title { font-size: 15px; } }
+
 /* =====================================================================
    MORNING CLASS NOTICE
    ===================================================================== */
@@ -993,6 +1004,19 @@ details.more>*:not(summary){margin:0 18px 18px}
     </div>
   </div>
 </section>
+
+<!-- NEWS（お知らせ） -->
+<div class="container" style="margin: 8px auto 0; position:relative; z-index:1;">
+  <div class="news-box fade-in">
+    <div class="news-eyebrow">NEWS</div>
+    <a class="news-item" href="https://www.instagram.com/jiujitsu_guild" target="_blank" rel="noopener">
+      <div class="news-date">2026.12.03</div>
+      <div class="news-title">【中央高校柔道部 × 柔術ギルド】柔道部の寝技指導がスタートしました</div>
+      <div class="news-text">柔術ギルドが、中央高校柔道部の寝技強化を指導させていただくことになりました。ブラジリアン柔術の寝技を通じて、柔道部の皆さんの力になれるよう取り組みます。これからも地域と一緒に、豊橋の柔術・柔道を盛り上げていきます。</div>
+      <span class="news-more">Instagramで見る →</span>
+    </a>
+  </div>
+</div>
 
 <!-- =====================================================================
      Morning Class Announcement（2027年〜 朝クラス開始の告知）
