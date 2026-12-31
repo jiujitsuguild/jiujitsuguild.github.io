@@ -942,15 +942,17 @@ details.more>*:not(summary){margin:0 18px 18px}
 .light .c-spar{background:#fff;border:1px dashed #C41E1E;color:#111}
 
 /* ===== New Year greeting ===== */
-.ny-overlay{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.82);padding:20px;}
-.ny-overlay.show{display:flex;animation:nyfade .6s ease;}
+.ny-overlay{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 35%,#2a0a0a 0%,#0a0a0a 70%);padding:20px;}
+.ny-overlay.show{display:flex;animation:nyfade .8s ease;}
 @keyframes nyfade{from{opacity:0}to{opacity:1}}
-.ny-box{position:relative;max-width:460px;width:100%;text-align:center;background:#0a0a0a;border:1px solid var(--red);padding:48px 28px 36px;}
-.ny-year{font-family:'Bebas Neue',sans-serif;font-size:72px;letter-spacing:6px;color:var(--red);line-height:1;}
-.ny-title{margin:14px 0 18px;font-size:19px;font-weight:700;color:#fff;letter-spacing:2px;}
-.ny-text{font-size:14px;line-height:2;color:#ccc;}
-.ny-sign{margin-top:22px;font-size:12px;letter-spacing:3px;color:#888;}
-.ny-close{margin-top:26px;background:var(--red);color:#fff;border:0;padding:12px 34px;font-size:13px;letter-spacing:2px;cursor:pointer;}
+.ny-box{position:relative;max-width:420px;width:100%;text-align:center;padding:24px 8px;}
+.ny-box:before,.ny-box:after{content:"";display:block;width:48px;height:2px;background:var(--red);margin:0 auto;}
+.ny-year{font-family:var(--font-en,'Bebas Neue',sans-serif);font-size:104px;letter-spacing:8px;padding-left:8px;color:var(--red);line-height:1;margin-top:28px;}
+.ny-title{margin:10px 0 26px;font-size:20px;font-weight:700;color:#fff;letter-spacing:1px;text-wrap:balance;}
+.ny-text{font-size:13px;line-height:1.9;color:#bbb;text-wrap:balance;margin-bottom:28px;}
+.ny-sign{margin-bottom:30px;font-size:11px;letter-spacing:2px;color:#777;}
+.ny-close{background:transparent;color:#fff;border:1px solid var(--red);padding:12px 40px;font-size:13px;letter-spacing:2px;cursor:pointer;margin-bottom:28px;}
+.ny-close:hover{background:var(--red);}
 </style>
 <script type="application/ld+json">
 {
