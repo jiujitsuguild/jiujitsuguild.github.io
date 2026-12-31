@@ -900,6 +900,17 @@ details.more>*:not(summary){margin:0 18px 18px}
 .split-in.one .split-text{max-width:680px}
 .c-spar{background:transparent;border:1px dashed var(--red-dim)}
 .light .c-spar{background:#fff;border:1px dashed #C41E1E;color:#111}
+
+/* ===== New Year greeting ===== */
+.ny-overlay{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.82);padding:20px;}
+.ny-overlay.show{display:flex;animation:nyfade .6s ease;}
+@keyframes nyfade{from{opacity:0}to{opacity:1}}
+.ny-box{position:relative;max-width:460px;width:100%;text-align:center;background:#0a0a0a;border:1px solid var(--red);padding:48px 28px 36px;}
+.ny-year{font-family:'Bebas Neue',sans-serif;font-size:72px;letter-spacing:6px;color:var(--red);line-height:1;}
+.ny-title{margin:14px 0 18px;font-size:19px;font-weight:700;color:#fff;letter-spacing:2px;}
+.ny-text{font-size:14px;line-height:2;color:#ccc;}
+.ny-sign{margin-top:22px;font-size:12px;letter-spacing:3px;color:#888;}
+.ny-close{margin-top:26px;background:var(--red);color:#fff;border:0;padding:12px 34px;font-size:13px;letter-spacing:2px;cursor:pointer;}
 </style>
 <script type="application/ld+json">
 {
@@ -1628,5 +1639,30 @@ window.addEventListener('scroll', () => {
 })();
 </script>
 <div class="sticky-cta"><a class="l" href="https://line.me/ti/p/BVePeGKQuA" target="_blank">Visita / Aula no LINE</a><a class="k" href="#schedule">Horários</a></div>
+
+<!-- New Year greeting (auto: 2027-01-01 to 2027-01-07 JST; preview with ?newyear=1) -->
+<div class="ny-overlay" id="nyOverlay" role="dialog" aria-modal="true">
+  <div class="ny-box">
+    <div class="ny-year">2027</div>
+    <div class="ny-title">Feliz Ano Novo!</div>
+    <div class="ny-text">Obrigado por fazer parte da Jiujitsu Guild em 2026.<br>Em 2027, vamos seguir construindo juntos<br>um lugar onde a técnica conecta pessoas.<br>Contamos com vocês, e bons treinos!</div>
+    <div class="ny-sign">JIUJITSU GUILD · Lucas</div>
+    <button class="ny-close" id="nyClose">Fechar</button>
+  </div>
+</div>
+<script>
+(function(){
+  var o=document.getElementById('nyOverlay'); if(!o) return;
+  var preview=/[?&]newyear=1/.test(location.search);
+  var t=Date.now()+(new Date().getTimezoneOffset()+540)*60000; // JST
+  var d=new Date(t), ok=(d.getFullYear()===2027&&d.getMonth()===0&&d.getDate()<=7);
+  var seen=false; try{seen=sessionStorage.getItem('nySeen')==='1';}catch(e){}
+  if(!(preview||(ok&&!seen))) return;
+  o.classList.add('show');
+  function close(){o.classList.remove('show');try{sessionStorage.setItem('nySeen','1');}catch(e){}}
+  document.getElementById('nyClose').addEventListener('click',close);
+  o.addEventListener('click',function(e){if(e.target===o)close();});
+})();
+</script>
 </body>
 </html>
